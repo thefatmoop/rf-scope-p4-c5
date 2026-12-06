@@ -36,7 +36,7 @@ A useful next step would be to use a programmable SDR transmitter such as a [Plu
 
 ## Parts
 
-| Part | Hardware |
+| Part | Hardware / quantity |
 | --- | --- |
 | ESP32-P4 touchscreen | [Waveshare ESP32-P4-WIFI6-Touch-LCD-5](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-5.htm), P4 revision 3 |
 | RTL-SDR receiver | [Nooelec NESDR SMArt v5](https://www.nooelec.com/store/sdr/sdr-receivers/nesdr-smart-sdr.html) |
@@ -44,6 +44,11 @@ A useful next step would be to use a programmable SDR transmitter such as a [Plu
 | USB-C panel-mount connector | [USB-C female socket with PCB and USB 2.0 pinout (10-pack)](https://www.amazon.com/dp/B0FNN4JMG3) |
 | USB-C power pigtail | [USB-C female to two bare wires, 24 AWG (2-pack)](https://www.amazon.com/dp/B0CNG2K1BJ) |
 | 20 × 20 mm heatsink | [Easycargo 20 × 20 × 10 mm heatsinks with 3M 8810 thermal adhesive tape (10-pack)](https://www.amazon.com/dp/B07BDKN3XV) |
+| M3 × 5 mm screws | 4 |
+| M2.5 × 5 mm screws | 8 |
+| M2 × 10 mm screws | 2 |
+| M2 × 8 mm screws | 2 |
+| M2 nuts | 2 |
 
 Also provide a suitable 5 V USB supply for the P4, USB data cables, an antenna matched to the frequencies you want to receive, a USB-C host-to-USB-A adapter for the RTL-SDR, and a female USB-A breakout with short wiring for the C5 connection below. The alternative dual-header layout uses two USB-A breakouts. The enclosure's three printable STL files are in [cad/](cad/README.md).
 
