@@ -4,7 +4,8 @@
 // Copyright2015 Craig Shelley;2024 Jason Lingohr.
 // FLEX_NEXT corrections by Vasyl Samoilov and the contributors named in its
 // source. Pinned revision1885e754688b7190d89250369c2585a7adee9bf4.
-// Sources+GPL text+hashes: validation/flex-20261107/upstream/.
+// Upstream source links: release-root THIRD_PARTY.md.
+// GPL texts: validation/flex-20261107/upstream/COPYING and COPYING.GPL3.
 // This bounded port implements ordinary short/long-address alpha/numeric
 // pages; unsupported secure/group/fragment formats remain metadata.
 #include "decode_flex_core.h"

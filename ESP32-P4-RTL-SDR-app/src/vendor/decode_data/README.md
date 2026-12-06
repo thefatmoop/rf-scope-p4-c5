@@ -12,8 +12,9 @@ own USB, Wi-Fi, receiver tuning, the speaker or a browser worker.
 [`1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb`](https://github.com/SAMS0N1TE/LakeShark/commit/1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb).
 Their exact source links and original/modified hashes are in
 [PROVENANCE.json](PROVENANCE.json); the original GPLv3 `LICENSE` is retained
-verbatim. Unmodified originals and upstream tests are retained under
-`validation/data-20261107/upstream/` for review.
+verbatim. The pinned upstream URLs in PROVENANCE.json provide the unmodified
+originals. The release includes the generated diagnostic vectors and target
+self-test headers under `validation/data-20261107/`.
 
 The pinned LakeShark tree contains no DTMF module. `dtmf.c/.h` instead adapt
 [multimon-ng's DTMF detector](https://github.com/EliasOenal/multimon-ng/blob/1885e754688b7190d89250369c2585a7adee9bf4/demod_dtmf.c),

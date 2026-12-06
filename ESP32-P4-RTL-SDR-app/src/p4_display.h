@@ -1,6 +1,6 @@
 #pragma once
 // HX8394 LCD-5 vendor sequence, Waveshare commit d144b34d8f384e84d2442e8733523560216a2f63.
-// See reference/displays_config.h and reference/LICENSE.txt.
+// The adapted table is below; see reference/LICENSE.waveshare.txt.
 #include <Arduino.h>
 struct lcd_init_cmd_t { int cmd; const void *data; size_t data_bytes; unsigned delay_ms; };
 static const lcd_init_cmd_t vendor_specific_init_default[] = {

@@ -43,6 +43,6 @@
     "sha256": "282d66f388012fd2b47e742e91a1ed63e07e44acc06735592de6e4d6b29bd40b"
   },
   "dtmfLicense": "GPL-2.0-or-later; upstream notice and GPL2text retained, combinedprojectGPL3",
-  "dtmfPortSha256": "ae2a42d5466d9693a5a63e455fc31549266742650c19a056429a05f25fead904",
+  "dtmfPortSha256": "1a9a06df8ad3329306f86889575caada53485b2e1367cee48b430c78936942fc",
   "note": "No upstream source executed; modified ports compiled/tested as native application source using independent generated signals. No RF sensitivity or live data-mode reception claimed."
 }

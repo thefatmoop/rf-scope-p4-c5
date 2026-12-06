@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: GPL-2.0-or-later
  * Native16k fixed-storage adaptation of multimon-ng demod_dtmf.c.
  * Copyright (C)1996 Thomas Sailer, (C)2024 Jason Lingohr.
- * Original source and full license retained in validation/data-20261107.
+ * Original source: UPSTREAM-DTMF.c.txt. Full license: LICENSE-GPL-2.0.
  * Changes: callbacks instead of printing/JSON;16000Hz/160sample blocks;
  * fixed512-entry sine table; require a complete40ms window, reset last=-1,
  * and reject sub−50dBFS windows. Energy/dominance/twist tests retain upstream.

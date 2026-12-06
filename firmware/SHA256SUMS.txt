@@ -1,1 +1,1 @@
-03c28f5890b9cc068050cb351a6c522c32d8c5050eed4fe73df97f7f4c33d689  rf-scope-p4-c5-firmware.zip
+229e146399935f8410fb3b373fbfb826b170c24dca0b918e9f2d517094d10faf  rf-scope-p4-c5-firmware.zip

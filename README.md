@@ -16,9 +16,11 @@ The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks
 
 | Part | Hardware |
 | --- | --- |
-| ESP32-P4 touchscreen | [Waveshare ESP32-P4-WIFI6-Touch-LCD-5](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-5.htm) |
+| ESP32-P4 touchscreen | [Waveshare ESP32-P4-WIFI6-Touch-LCD-5](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-5.htm), P4 revision 3 |
 | RTL-SDR receiver | [Nooelec NESDR SMArt v5](https://www.nooelec.com/store/sdr/sdr-receivers/nesdr-smart-sdr.html) |
 | Optional USB receiver | [Waveshare ESP32-C5-WIFI6-KIT-N16R8](https://www.amazon.com/dp/B0G34WYL8M) |
+
+Also provide a suitable 5 V USB supply for the P4, USB data cables, an antenna matched to the frequencies you want to receive, a USB-C host-to-USB-A adapter for the RTL-SDR, and a female USB-A breakout with short wiring for the C5 connection below. The alternative dual-header layout uses two USB-A breakouts. The enclosure's three printable STL files are in [cad/](cad/README.md).
 
 ## Connect the receivers
 
@@ -75,4 +77,6 @@ The C5 uses its native USB-C port for reception. Its separate UART port is for p
 
 The P4 application and offline browser UI are in `ESP32-P4-RTL-SDR-app/`. The modified C5 receiver is in `esp32_c5_sdr/upstream/`. Both use the frequency-sweep planner in `shared/`.
 
-The P4 uses LakeShark's radio adapter, Osmocom RTL-SDR tuner code, Waveshare display initialization and Adafruit bitmap glyphs. The C5 adapter builds on ESPsoup and ESPARGOS ESP-SDR, with a radix-4 FFT adapted from widscan58. The source files retain their individual notices. [Project license](LICENSE) · [RTL-SDR provenance](ESP32-P4-RTL-SDR-app/lib/rtl_sdr/UPSTREAM.md) · [C5 upstream notice](esp32_c5_sdr/upstream/NOTICE)
+The C5 receiver builds on Peter Holzhauser and the ESPsoup contributors' firmware, derived from ESPARGOS ESP-SDR. The driver used with the Nooelec dongle comes from Osmocom RTL-SDR through xtrsdr, with LakeShark's ESP32 USB adapter. Thank you to those authors and to the projects listed in the full credits. [ESPsoup](https://github.com/pit711/espsoup-firmware) · [ESPARGOS ESP-SDR](https://github.com/ESPARGOS/esp-sdr) · [Osmocom RTL-SDR](https://github.com/osmocom/rtl-sdr) · [xtrsdr](https://github.com/XTR1984/xtrsdr) · [LakeShark](https://github.com/SAMS0N1TE/LakeShark)
+
+The release also uses widscan58 FFT code, multimon-ng decoder code, Alex Beal's LoRa work, Waveshare display initialization, Adafruit glyphs, JetKVM patches and Espressif components. The combined firmware is distributed under GPL version 3, with the individual source notices retained. [Full credits and licenses](THIRD_PARTY.md) · [Project license](LICENSE) · [Release verification](RELEASE-NOTES.md)
