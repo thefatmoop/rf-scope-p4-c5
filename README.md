@@ -18,9 +18,9 @@ Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/
 
 ## AUTO analyzer annotation study
 
-[![Four annotated FLRC spectrograms showing three successful payload decodes and one failed decode at low signal-to-noise ratio](docs/images/auto-analyzer-flrc-study.png)](docs/ANNOTATION-STUDY.pdf)
+[![AI-edited preview of four annotated FLRC spectrograms showing three successful payload decodes and one failed decode at low signal-to-noise ratio](docs/images/auto-analyzer-flrc-study.png)](docs/ANNOTATION-STUDY.pdf)
 
-*FLRC examples from the AUTO analyzer study: three successful decodes and one failed decode at low signal-to-noise ratio. Click the image to open the full report.*
+*AI-edited preview of FLRC examples from the AUTO analyzer study: three successful decodes and one failed decode at low signal-to-noise ratio. Click the image for the original measurement plots and results in the full report.*
 
 The main achievement of this working proof of concept for a limited “universal decoder” is an end-to-end agentic workflow on real test hardware. The AI agent configures both radio chipsets, cycles through their supported transmission configurations, captures I/Q data through the SDR tool’s agent API, and analyzes the results to develop the decoder. It then adds noise to the recorded signals, checks whether it can still recover the transmitted payloads, and iterates to improve the decoder’s robustness.
 
