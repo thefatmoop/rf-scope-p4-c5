@@ -17,7 +17,7 @@ Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/
 
 ## AUTO analyzer annotation study
 
-The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks through how the November 18, 2026 P4 development build analyzed recordings from SX1276 and LR2021 transmitters. Annotated examples show where the decoder recovered the transmitted payload, where it missed a frame, and where it reported incorrect bytes. The opening scoreboard compares clean recordings with cases that add noise or cut off part of the signal.
+The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks through how the P4 development build analyzed recordings from SX1276 and LR2021 transmitters. Annotated examples show where the decoder recovered the transmitted payload, where it missed a frame, and where it reported incorrect bytes. The opening scoreboard compares clean recordings with cases that add noise or cut off part of the signal.
 
 Download the [raw I/Q dataset and annotations](https://github.com/thefatmoop/rf-scope-p4-c5/releases/tag/iq-dataset-v1): 783 recordings, with transmitter descriptions, original capture annotations where available, and SHA-256 checksums. The [dataset guide and searchable manifest](datasets/iq/README.md) explain the file format, label provenance, and relationship to the study. The study's AUTO analyzer is a development snapshot; the firmware bundle on this page provides the protocol-specific decoders listed above.
 
