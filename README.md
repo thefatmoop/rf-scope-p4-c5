@@ -43,6 +43,7 @@ A useful next step would be to use a programmable SDR transmitter such as a [Plu
 | Optional USB receiver | [Waveshare ESP32-C5-WIFI6-KIT-N16R8](https://www.amazon.com/dp/B0G34WYL8M) |
 | USB-C panel-mount connector | [USB-C female socket with PCB and USB 2.0 pinout (10-pack)](https://www.amazon.com/dp/B0FNN4JMG3) |
 | USB-C power pigtail | [USB-C female to two bare wires, 24 AWG (2-pack)](https://www.amazon.com/dp/B0CNG2K1BJ) |
+| 20 × 20 mm heatsink | [Easycargo 20 × 20 × 10 mm heatsinks with 3M 8810 thermal adhesive tape (10-pack)](https://www.amazon.com/dp/B07BDKN3XV) |
 
 Also provide a suitable 5 V USB supply for the P4, USB data cables, an antenna matched to the frequencies you want to receive, a USB-C host-to-USB-A adapter for the RTL-SDR, and a female USB-A breakout with short wiring for the C5 connection below. The alternative dual-header layout uses two USB-A breakouts. The enclosure's three printable STL files are in [cad/](cad/README.md).
 
