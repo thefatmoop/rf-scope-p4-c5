@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="132" viewBox="0 0 720 132" role="img" aria-labelledby="title">
+  <title id="title">Watch the RF Scope hardware teardown on YouTube</title>
+  <rect width="720" height="132" rx="12" fill="#101c25"/>
+  <rect x="26" y="26" width="80" height="80" rx="40" fill="#70e1dc"/>
+  <path d="M59 49v34l26-17z" fill="#101c25"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="131" y="65" font-size="36" font-weight="700" fill="#f3f7fa">Hardware Teardown</text>
+    <text x="133" y="96" font-size="21" fill="#a8e8e5">Click Here to Watch on YouTube</text>
+  </g>
+</svg>

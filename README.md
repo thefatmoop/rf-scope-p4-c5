@@ -1,8 +1,6 @@
 # RF Scope for ESP32-P4 and ESP32-C5
 
-[![Watch the RF Scope video on YouTube](docs/images/rf-scope-video.svg)](https://youtu.be/DcC7IONO_wA)
-
-[Watch the hardware teardown on YouTube](https://youtu.be/lPwlBLJQlwg)
+[![RF Scope — Click Here to Watch on YouTube](docs/images/rf-scope-video.svg)](https://youtu.be/DcC7IONO_wA)
 
 Turn a Waveshare ESP32-P4-WIFI6-Touch-LCD-5 into a touchscreen spectrum and waterfall display. Plug a Nooelec NESDR V5 into the P4's high-speed USB port for RTL-SDR reception. Add a Waveshare ESP32-C5-WIFI6-KIT-N16R8 on the second USB interface for snapshot spectra around 2.4 and 5.8 GHz. Both receivers can stay plugged in. The P4 reads one at a time.
 
@@ -56,6 +54,8 @@ J3 pin 29   GND    --------------  4  GND      |
 The diagrams assume the P4 supplies both receivers with 5 V. If a breakout already has an external VBUS supply, leave its J3 5 V lead open and keep the common ground. Keep each D+/D- pair together. Use a short, USB 2.0 high-speed-rated cable or controlled-impedance traces for the RTL-SDR path. The onboard OTG adapter is the configuration used in the project hardware checks.
 
 The C5 uses its native USB-C port for reception. Its separate UART port is for programming and diagnostics. Waveshare documents both connectors and the P4 header numbering. [P4 pinout](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-5#pinout-definition) · [P4 schematic](https://files.waveshare.com/wiki/ESP32-P4-WIFI6-Touch-LCD-5/ESP32-P4-WIFI6-Touch-LCD-5-Schematic.pdf) · [C5 schematic](https://files.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX/ESP32-C5-WIFI6-KIT-NXRX-Schematic.pdf)
+
+[![Hardware Teardown — Click Here to Watch on YouTube](docs/images/hardware-teardown-video.svg)](https://youtu.be/lPwlBLJQlwg)
 
 ## First use
 
