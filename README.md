@@ -6,6 +6,15 @@ Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/
 
 ## Connect the receivers
 
+![Waveshare P4 LCD-5 J3 connector with the 5V labels at the right and the USB data labels immediately above the header](docs/images/p4-j3-header.png)
+
+With the board oriented as shown, pin **1** is at the far-right `5V` marking. Follow the lower line of printed labels from right to left to find the four USB data signals:
+
+| Receiver | D− marking on board | D+ marking on board |
+| --- | --- | --- |
+| C5 native USB | `24` (GPIO24, J3 pin **21**) | `25` (GPIO25, J3 pin **23**) |
+| RTL-SDR header breakout | `DM` (J3 pin **25**) | `DP` (J3 pin **27**) |
+
 The numbers below are **physical pins on J3**, the P4's 40-pin header. Locate pin 1 on the board before connecting power. Each USB-A column gives the numbered contacts of a **female USB-A breakout**. Use its signal labels to identify the contacts from the solder side.
 
 ```text
