@@ -22,7 +22,7 @@ Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/
 
 *AI-edited preview of FLRC examples from the AUTO analyzer study: three successful decodes and one failed decode at low signal-to-noise ratio. Click the image for the original measurement plots and results in the full report.*
 
-The main achievement of this working proof of concept for a limited “universal decoder” is an end-to-end agentic workflow on real test hardware. The AI agent configures both radio chipsets, cycles through their supported transmission configurations, captures I/Q data through the SDR tool’s agent API, and analyzes the results to develop the decoder. It then adds noise to the recorded signals, checks whether it can still recover the transmitted payloads, and iterates to improve the decoder’s robustness.
+The main achievement of this working proof of concept for a limited “universal decoder” is an end-to-end agentic workflow on real test hardware. The AI agent developed the test firmware and the SDR tool’s agent API, then used them to configure both radio chipsets, cycle through their supported transmission configurations, and capture I/Q data. It analyzed the recordings to develop the decoder, added noise to test whether the transmitted payloads could still be recovered, and iterated to improve the decoder’s robustness.
 
 The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks through how the P4 development build analyzed recordings from SX1276 and LR2021 transmitters. Annotated examples show where the decoder recovered the transmitted payload, where it missed a frame, and where it reported incorrect bytes. The opening scoreboard compares clean recordings with cases that add noise or cut off part of the signal.
 
