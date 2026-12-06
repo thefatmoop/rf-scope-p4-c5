@@ -6,12 +6,13 @@
 
 RF Scope turns a Waveshare ESP32-P4 touchscreen and a Nooelec RTL-SDR into a standalone radio receiver with a live spectrum, waterfall, local audio, and signal decoders. Use it directly on the touchscreen or connect over Wi-Fi to explore and control the receiver from a web browser.
 
+- **AUTO analyzer and demodulator (development build):** find bursts in a selected waterfall region, identify modulation, and attempt payload recovery across **2-FSK, GFSK, MSK, GMSK, OOK, 4-FSK, 8-FSK, BPSK, QPSK, AFSK, LoRa, and FLRC**. The [annotation study](docs/ANNOTATION-STUDY.pdf) documents results and limitations for each type, with recordings and annotations in the [I/Q dataset](datasets/iq/README.md).
+- **Explore 2.4 and 5.8 GHz with the C5 add-on:** connect a Waveshare ESP32-C5-WIFI6-KIT-N16R8 to the second USB interface for snapshot spectra. The Nooelec and C5 can remain connected, with one receiver active at a time.
+- **Work with an AI agent:** the device's `/ai` operating guide and HTTP control/state API support agentic workflows: inspect receiver state, tune a signal, adjust its view, capture I/Q, run supported decoders, and check the results. Connect an external agent through the web interface or API; the guide describes the controls and verification steps.
 - **Listen on the P4:** local AM, FM/NFM, USB, LSB, and WFM demodulation with audio through the P4 speaker. USB and LSB are upper and lower sideband. Browser listening supports AM, NFM, USB, and LSB; WFM plays on the P4.
 - **Explore the spectrum:** touch tuning, adjustable bandwidth and FFT size, waterfall history, peak hold, gain and level controls, and wider-band surveys using frequency sweeps.
 - **Use the Wi-Fi web interface:** join your network or connect to the device's access point for remote tuning, live spectrum and waterfall views, audio controls, decoding, and firmware updates. The interface is served by the P4, with its pages and scripts stored locally.
-- **Decode signals:** built-in POCSAG, FLEX, APRS/AX.25, SAME, DTMF, ADS-B, LoRa, and raw 2-FSK/GFSK decoders, including automatic rate detection in supported modes. The experimental **AUTO demodulator/analyzer** is documented in the [annotation study](docs/ANNOTATION-STUDY.pdf) and [I/Q dataset](datasets/iq/README.md). The study uses a separate development build.
-- **Work with an AI agent:** the device's `/ai` operating guide and HTTP control/state API support agentic workflows: inspect receiver state, tune a signal, adjust its view, capture I/Q, run supported decoders, and check the results. Connect an external agent through the web interface or API; the guide describes the controls and verification steps.
-- **Explore 2.4 and 5.8 GHz with the C5 add-on:** connect a Waveshare ESP32-C5-WIFI6-KIT-N16R8 to the second USB interface for snapshot spectra. The Nooelec and C5 can remain connected, with one receiver active at a time.
+- **Decode signals:** built-in POCSAG, FLEX, APRS/AX.25, SAME, DTMF, ADS-B, LoRa, and raw 2-FSK/GFSK decoders, including automatic rate detection in supported modes.
 
 Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/refs/heads/main/firmware/rf-scope-p4-c5-firmware.zip) for the boards or the [three STL models](cad/README.md) for the printed enclosure.
 
