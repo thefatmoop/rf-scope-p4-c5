@@ -1,4 +1,6 @@
-# RF Scope for ESP32-P4 and ESP32-C5
+![RF Scope touchscreen displaying a live spectrum and waterfall centered at 100 MHz](docs/images/rf-scope-touchscreen.jpg)
+
+# RF Scope - ESP32-P4 SDR receiver
 
 [![RF Scope — Click Here to Watch on YouTube](docs/images/rf-scope-video.svg)](https://youtu.be/DcC7IONO_wA)
 
