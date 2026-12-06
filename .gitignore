@@ -12,3 +12,5 @@ esp32_c5_sdr/upstream/components/esp-dsp/
 esp32_c5_sdr/upstream/sdkconfig
 esp32_c5_sdr/upstream/sdkconfig.old
 esp32_c5_sdr/upstream/dependencies.lock
+datasets/iq/**/*.cu8
+datasets/iq/**/*.zip

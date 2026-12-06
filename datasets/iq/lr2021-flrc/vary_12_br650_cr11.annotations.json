@@ -1,0 +1,169 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 15523579,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=650 cr=4 count=1 hex=7bf5f302c921f1487f8ed1a2c5e40269dd21ee65a0c6c3c01303193b4c3a53696afbaa3f9297d36cbec868e56491fbe45e1ca5ad390f64ba8fe0c64c62bc5d7341545035956efa19e73d2974a133bc8d4f3f650a6b9894030e60171e620d0cdc9b670387c582af2feacaeca6bfd554763abc691c1cbcafcdb2224a9f06c5dc ; tx br=650 cr=4 count=1 hex=a923bab86a7dcced9c11389ffe0fd121aba3fc19fd19fbc0e365894672c0d2 ; tx br=650 cr=4 count=1 hex=e4298a7fed86b736974776b4af127fa84118bf0db069ec96e1b3b520b75cb81adb4b89998c567d825200794fa707",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 918000000,
+    "flrc:tx_freq_hz": 918000000,
+    "flrc:offset_hz": -128000,
+    "flrc:bitrate": 650000,
+    "flrc:bursts": [
+      {
+        "start": 441114,
+        "end": 444849,
+        "ms": 1.824,
+        "peak_code": 18.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.1
+      },
+      {
+        "start": 869142,
+        "end": 870455,
+        "ms": 0.641,
+        "peak_code": 19.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.9
+      },
+      {
+        "start": 1289106,
+        "end": 1290799,
+        "ms": 0.827,
+        "peak_code": 20.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.0
+      }
+    ],
+    "flrc:sent_at_unix": 1794907358.7886963
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 441206,
+      "core:sample_count": 3545,
+      "core:freq_lower_edge": 917609297,
+      "core:freq_upper_edge": 918389297,
+      "core:label": "FLRC 650k CR 1/1 len 127 OK",
+      "core:comment": "seq 12172 payload 7bf5f302c921f1487f8ed1a2c5e40269dd21ee65a0c6c3c01303193b4c3a53696afbaa3f9297d36cbec868e56491fbe45e1ca5ad390f64ba8fe0c64c62bc5d7341545035956efa19e73d2974a133bc8d4f3f650a6b9894030e60171e620d0cdc9b670387c582af2feacaeca6bfd554763abc691c1cbcafcdb2224a9f06c5dc",
+      "flrc:air_hex": "2d014b1d007f7bf5f302c921f1487f8ed1a2c5e40269dd21ee65a0c6c3c01303193b4c3a53696afbaa3f9297d36cbec868e56491fbe45e1ca5ad390f64ba8fe0c64c62bc5d7341545035956efa19e73d2974a133bc8d4f3f650a6b9894030e60171e620d0cdc9b670387c582af2feacaeca6bfd554763abc691c1cbcafcdb2224a9f06c5dca56c",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 23.8,
+      "flrc:marks": {
+        "agc_preamble_start": 441206.1,
+        "preamble21_start": 441281.7,
+        "sync_start": 441347.9,
+        "body_start": 441448.7,
+        "payload_start": 441499.1,
+        "crc_start": 444700.3,
+        "end": 444750.7
+      }
+    },
+    {
+      "core:sample_start": 869232,
+      "core:sample_count": 1126,
+      "core:freq_lower_edge": 917609297,
+      "core:freq_upper_edge": 918389297,
+      "core:label": "FLRC 650k CR 1/1 len 31 OK",
+      "core:comment": "seq 12173 payload a923bab86a7dcced9c11389ffe0fd121aba3fc19fd19fbc0e365894672c0d2",
+      "flrc:air_hex": "2d014b1d001fa923bab86a7dcced9c11389ffe0fd121aba3fc19fd19fbc0e365894672c0d23786",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 23.8,
+      "flrc:marks": {
+        "agc_preamble_start": 869232.6,
+        "preamble21_start": 869308.2,
+        "sync_start": 869374.4,
+        "body_start": 869475.2,
+        "payload_start": 869525.6,
+        "crc_start": 870307.0,
+        "end": 870357.4
+      }
+    },
+    {
+      "core:sample_start": 1289198,
+      "core:sample_count": 1504,
+      "core:freq_lower_edge": 917609359,
+      "core:freq_upper_edge": 918389359,
+      "core:label": "FLRC 650k CR 1/1 len 46 OK",
+      "core:comment": "seq 12174 payload e4298a7fed86b736974776b4af127fa84118bf0db069ec96e1b3b520b75cb81adb4b89998c567d825200794fa707",
+      "flrc:air_hex": "2d014b1d002ee4298a7fed86b736974776b4af127fa84118bf0db069ec96e1b3b520b75cb81adb4b89998c567d825200794fa7072dd8",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 23.8,
+      "flrc:marks": {
+        "agc_preamble_start": 1289198.3,
+        "preamble21_start": 1289273.9,
+        "sync_start": 1289340.1,
+        "body_start": 1289440.9,
+        "payload_start": 1289491.3,
+        "crc_start": 1290650.8,
+        "end": 1290701.2
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 12172,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "1/1",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "7bf5f302c921f1487f8ed1a2c5e40269dd21ee65a0c6c3c01303193b4c3a53696afbaa3f9297d36cbec868e56491fbe45e1ca5ad390f64ba8fe0c64c62bc5d7341545035956efa19e73d2974a133bc8d4f3f650a6b9894030e60171e620d0cdc9b670387c582af2feacaeca6bfd554763abc691c1cbcafcdb2224a9f06c5dc"
+    },
+    {
+      "event": "tx",
+      "seq": 12173,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "1/1",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "a923bab86a7dcced9c11389ffe0fd121aba3fc19fd19fbc0e365894672c0d2"
+    },
+    {
+      "event": "tx",
+      "seq": 12174,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "1/1",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "e4298a7fed86b736974776b4af127fa84118bf0db069ec96e1b3b520b75cb81adb4b89998c567d825200794fa707"
+    }
+  ]
+}

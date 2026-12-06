@@ -4,13 +4,22 @@
 
 [![RF Scope — Click Here to Watch on YouTube](docs/images/rf-scope-video.svg)](https://youtu.be/DcC7IONO_wA)
 
-Turn a Waveshare ESP32-P4-WIFI6-Touch-LCD-5 into a touchscreen spectrum and waterfall display. Plug a Nooelec NESDR V5 into the P4's high-speed USB port for RTL-SDR reception. Add a Waveshare ESP32-C5-WIFI6-KIT-N16R8 on the second USB interface for snapshot spectra around 2.4 and 5.8 GHz. Both receivers can stay plugged in. The P4 reads one at a time.
+RF Scope turns a Waveshare ESP32-P4 touchscreen and a Nooelec RTL-SDR into a standalone radio receiver with a live spectrum, waterfall, local audio, and signal decoders. Use it directly on the touchscreen or connect over Wi-Fi to explore and control the receiver from a web browser.
+
+- **Listen on the P4:** local AM, FM/NFM, USB, LSB, and WFM demodulation with audio through the P4 speaker. USB and LSB are upper and lower sideband. Browser listening supports AM, NFM, USB, and LSB; WFM plays on the P4.
+- **Explore the spectrum:** touch tuning, adjustable bandwidth and FFT size, waterfall history, peak hold, gain and level controls, and wider-band surveys using frequency sweeps.
+- **Use the Wi-Fi web interface:** join your network or connect to the device's access point for remote tuning, live spectrum and waterfall views, audio controls, decoding, and firmware updates. The interface is served by the P4, with its pages and scripts stored locally.
+- **Decode signals:** built-in POCSAG, FLEX, APRS/AX.25, SAME, DTMF, ADS-B, LoRa, and raw 2-FSK/GFSK decoders, including automatic rate detection in supported modes. The experimental **AUTO demodulator/analyzer** is documented in the [annotation study](docs/ANNOTATION-STUDY.pdf) and [I/Q dataset](datasets/iq/README.md); that study uses a separate November 18 development build.
+- **Work with an AI agent:** the device's `/ai` operating guide and HTTP control/state API support agentic workflows: inspect receiver state, tune a signal, adjust its view, capture I/Q, run supported decoders, and check the results. Connect an external agent through the web interface or API; the guide describes the controls and verification steps.
+- **Explore 2.4 and 5.8 GHz with the C5 add-on:** connect a Waveshare ESP32-C5-WIFI6-KIT-N16R8 to the second USB interface for snapshot spectra. The Nooelec and C5 can remain connected, with one receiver active at a time.
 
 Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/refs/heads/main/firmware/rf-scope-p4-c5-firmware.zip) for the boards or the [three STL models](cad/README.md) for the printed enclosure.
 
 ## AUTO analyzer annotation study
 
 The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks through how the November 18, 2026 P4 development build analyzed recordings from SX1276 and LR2021 transmitters. Annotated examples show where the decoder recovered the transmitted payload, where it missed a frame, and where it reported incorrect bytes. The opening scoreboard compares clean recordings with cases that add noise or cut off part of the signal.
+
+Download the [raw I/Q dataset and annotations](https://github.com/thefatmoop/rf-scope-p4-c5/releases/tag/iq-dataset-v1): 783 recordings, with transmitter descriptions, original capture annotations where available, and SHA-256 checksums. The [dataset guide and searchable manifest](datasets/iq/README.md) explain the file format, label provenance, and relationship to the study. The study's AUTO analyzer is a development snapshot; the firmware bundle on this page provides the protocol-specific decoders listed above.
 
 ## Parts
 

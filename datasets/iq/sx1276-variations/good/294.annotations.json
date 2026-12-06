@@ -1,0 +1,57 @@
+{
+  "rate": 1024000,
+  "loHz": 914154100,
+  "lowHz": 913996100,
+  "highHz": 914152100,
+  "boxes": {
+    "tight": {
+      "lowHz": 913996100,
+      "highHz": 914152100
+    },
+    "roomy": {
+      "lowHz": 913995600,
+      "highHz": 914152600
+    }
+  },
+  "settings": {},
+  "index": 294,
+  "label": "LORA SF7 125K CR7",
+  "sentHex": "4641424c45204c4f524120534637203132354b20435237202330303030",
+  "variation": {
+    "index": 294,
+    "mode": "lora",
+    "label": "LORA SF7 125K CR7",
+    "baud": 0,
+    "deviation_hz": 0,
+    "shaping": 0,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 0,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "",
+    "sf": 7,
+    "bandwidth_hz": 125000,
+    "cr": 7,
+    "sync": 18,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 8,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 500000,
+  "viewCenterHz": 914090100,
+  "carrierHz": 914074100,
+  "lines": [
+    914154100
+  ],
+  "gain": 338,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

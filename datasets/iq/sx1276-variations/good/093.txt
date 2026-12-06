@@ -1,0 +1,29 @@
+SX1276 test transmitter, VARIATIONS entry 93: GFSK 100000 D200000 BT1.0  (good signal level)
+
+File: 093.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 914.379100 MHz
+Length: 1974272 complex samples (0.964 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 33.8 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech SX1276 (ESP32 signal generator), set to 914.090000 MHz, 2 dBm (PA_BOOST)
+
+Modulation: GFSK (the SX1276's own FSK modulator)
+Bit rate: 100000 bit/s (one bit per symbol)
+Frequency deviation: +/-200000 Hz (tones 400000 Hz apart)
+Pulse shaping: Gaussian, BT 1.0
+
+Frame on air, in order:
+  preamble: 8 bytes of 0xAA
+  sync word: 2D D4 A7 39
+  payload
+Line code: NRZ, most significant bit first
+
+Payload sent (37 bytes):
+  hex:   46 41 42 4C 45 20 47 46 53 4B 20 31 30 30 30 30 30 20 44 32 30 30 30 30 30 20 42 54 31 2E 30 20 23 30 30 30 34
+  ascii: FABLE GFSK 100000 D200000 BT1.0 #0004
+  (the payload field only; preamble, sync word, length, address and CRC are not included)
+
+The recording holds one frame, sent once, somewhere in it.

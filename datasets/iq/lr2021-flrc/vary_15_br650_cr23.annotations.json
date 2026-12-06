@@ -1,0 +1,169 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 15596155,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=650 cr=5 count=1 hex=63db5c251845 ; tx br=650 cr=5 count=1 hex=5022dfeedf81f51b6c7148d29e8337b1354ea50125291278428c7e823241a4af43e6f18abfd00b96e2872689ac3140f7781f94736f4cd93b65f4d4dfc71a3cc20d997ae2505f9e1ece5c2791426613e51dd4f542fce8102099b12b20ceeda24787e468b157a55b0d41db9321832e2bc2 ; tx br=650 cr=5 count=1 hex=6f76657220717569636b206a756d70732062726f776e206a756d7073207465737420666f7820666f782074657374206c617a79206a756d70732062726f776e2074686520464c524320464c5243204c5232303231204c5232303231206a756d7073207061636b6574206c61",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 918000000,
+    "flrc:tx_freq_hz": 918000000,
+    "flrc:offset_hz": -128000,
+    "flrc:bitrate": 650000,
+    "flrc:bursts": [
+      {
+        "start": 711847,
+        "end": 712686,
+        "ms": 0.41,
+        "peak_code": 19.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.8
+      },
+      {
+        "start": 1131683,
+        "end": 1136530,
+        "ms": 2.367,
+        "peak_code": 19.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.1
+      },
+      {
+        "start": 1660044,
+        "end": 1664704,
+        "ms": 2.275,
+        "peak_code": 18.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.1
+      }
+    ],
+    "flrc:sent_at_unix": 1794907431.4301414
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 711939,
+      "core:sample_count": 650,
+      "core:freq_lower_edge": 917609369,
+      "core:freq_upper_edge": 918389369,
+      "core:label": "FLRC 650k CR 2/3 len 6 OK",
+      "core:comment": "seq 12181 payload 63db5c251845",
+      "flrc:air_hex": "2d014b1d000663db5c2518453e7b",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 23.7,
+      "flrc:marks": {
+        "agc_preamble_start": 711939.3,
+        "preamble21_start": 712014.9,
+        "sync_start": 712081.1,
+        "body_start": 712181.9,
+        "payload_start": 712257.5,
+        "crc_start": 712484.4,
+        "end": 712588.4
+      }
+    },
+    {
+      "core:sample_start": 1131775,
+      "core:sample_count": 4658,
+      "core:freq_lower_edge": 917609307,
+      "core:freq_upper_edge": 918389307,
+      "core:label": "FLRC 650k CR 2/3 len 112 OK",
+      "core:comment": "seq 12182 payload 5022dfeedf81f51b6c7148d29e8337b1354ea50125291278428c7e823241a4af43e6f18abfd00b96e2872689ac3140f7781f94736f4cd93b65f4d4dfc71a3cc20d997ae2505f9e1ece5c2791426613e51dd4f542fce8102099b12b20ceeda24787e468b157a55b0d41db9321832e2bc2",
+      "flrc:air_hex": "2d014b1d00705022dfeedf81f51b6c7148d29e8337b1354ea50125291278428c7e823241a4af43e6f18abfd00b96e2872689ac3140f7781f94736f4cd93b65f4d4dfc71a3cc20d997ae2505f9e1ece5c2791426613e51dd4f542fce8102099b12b20ceeda24787e468b157a55b0d41db9321832e2bc23eaf",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 23.7,
+      "flrc:marks": {
+        "agc_preamble_start": 1131775.3,
+        "preamble21_start": 1131850.9,
+        "sync_start": 1131917.1,
+        "body_start": 1132017.9,
+        "payload_start": 1132093.5,
+        "crc_start": 1136328.2,
+        "end": 1136432.1
+      }
+    },
+    {
+      "core:sample_start": 1660138,
+      "core:sample_count": 4468,
+      "core:freq_lower_edge": 917609379,
+      "core:freq_upper_edge": 918389379,
+      "core:label": "FLRC 650k CR 2/3 len 107 OK",
+      "core:comment": "seq 12183 payload 6f76657220717569636b206a756d70732062726f776e206a756d7073207465737420666f7820666f782074657374206c617a79206a756d70732062726f776e2074686520464c524320464c5243204c5232303231204c5232303231206a756d7073207061636b6574206c61",
+      "flrc:air_hex": "2d014b1d006b6f76657220717569636b206a756d70732062726f776e206a756d7073207465737420666f7820666f782074657374206c617a79206a756d70732062726f776e2074686520464c524320464c5243204c5232303231204c5232303231206a756d7073207061636b6574206c613d01",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 23.7,
+      "flrc:marks": {
+        "agc_preamble_start": 1660138.1,
+        "preamble21_start": 1660213.7,
+        "sync_start": 1660279.9,
+        "body_start": 1660380.7,
+        "payload_start": 1660456.3,
+        "crc_start": 1664501.9,
+        "end": 1664605.9
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 12181,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "2/3",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "63db5c251845"
+    },
+    {
+      "event": "tx",
+      "seq": 12182,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "2/3",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "5022dfeedf81f51b6c7148d29e8337b1354ea50125291278428c7e823241a4af43e6f18abfd00b96e2872689ac3140f7781f94736f4cd93b65f4d4dfc71a3cc20d997ae2505f9e1ece5c2791426613e51dd4f542fce8102099b12b20ceeda24787e468b157a55b0d41db9321832e2bc2"
+    },
+    {
+      "event": "tx",
+      "seq": 12183,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "2/3",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "6f76657220717569636b206a756d70732062726f776e206a756d7073207465737420666f7820666f782074657374206c617a79206a756d70732062726f776e2074686520464c524320464c5243204c5232303231204c5232303231206a756d7073207061636b6574206c61"
+    }
+  ]
+}

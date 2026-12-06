@@ -1,0 +1,57 @@
+{
+  "rate": 64000,
+  "loHz": 914075600,
+  "lowHz": 914058601,
+  "highHz": 914089599,
+  "boxes": {
+    "tight": {
+      "lowHz": 914058601,
+      "highHz": 914089599
+    },
+    "roomy": {
+      "lowHz": 914058100,
+      "highHz": 914090100
+    }
+  },
+  "settings": {},
+  "index": 266,
+  "label": "LORA SF10 20.8K",
+  "sentHex": "4641424c45204c4f524120534631302032302e384b202330303034",
+  "variation": {
+    "index": 266,
+    "mode": "lora",
+    "label": "LORA SF10 20.8K",
+    "baud": 0,
+    "deviation_hz": 0,
+    "shaping": 0,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 0,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "",
+    "sf": 10,
+    "bandwidth_hz": 20800,
+    "cr": 5,
+    "sync": 18,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 8,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 50000,
+  "viewCenterHz": 914075600,
+  "carrierHz": 914074100,
+  "lines": [
+    914091600
+  ],
+  "gain": 37,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

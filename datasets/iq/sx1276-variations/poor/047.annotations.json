@@ -1,0 +1,58 @@
+{
+  "rate": 256000,
+  "loHz": 914107900,
+  "lowHz": 914042300,
+  "highHz": 914105900,
+  "boxes": {
+    "tight": {
+      "lowHz": 914042300,
+      "highHz": 914105900
+    },
+    "roomy": {
+      "lowHz": 914041800,
+      "highHz": 914106400
+    }
+  },
+  "settings": {},
+  "index": 47,
+  "label": "GFSK 9600 D19200 BT0.3",
+  "sentHex": "4641424c45204746534b203936303020443139323030204254302e33202330303135",
+  "variation": {
+    "index": 47,
+    "mode": "gfsk",
+    "label": "GFSK 9600 D19200 BT0.3",
+    "baud": 9600,
+    "deviation_hz": 19200,
+    "shaping": 3,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 8,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "2dd4a739",
+    "sf": 0,
+    "bandwidth_hz": 0,
+    "cr": 0,
+    "sync": 0,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 0,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 200000,
+  "viewCenterHz": 914091900,
+  "carrierHz": 914074100,
+  "lines": [
+    914107900,
+    914184900
+  ],
+  "gain": 37,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

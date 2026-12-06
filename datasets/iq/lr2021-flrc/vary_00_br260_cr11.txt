@@ -1,0 +1,37 @@
+LR2021 FLRC generator, command `tx br=260 cr=4 count=1 hex=6a756d707320 ; tx br=260 cr=4 count=1 hex=4024272c3c43 ; tx br=260 cr=4 count=1 hex=97549a333333333333333333333355c99cf968af07`
+
+File: vary_00_br260_cr11.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 260 kb/s (on air, before coding is removed)
+Coding rate: 1/1 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 2D014B1D (32 bits)
+CRC: 2 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 3 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 12115, payload (6 bytes):
+    hex:   6A 75 6D 70 73 20
+    ascii: jumps 
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00066A756D7073204ECE
+
+  Packet 2, generator sequence 12116, payload (6 bytes):
+    hex:   40 24 27 2C 3C 43
+    ascii: @$',<C
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00064024272C3C43D94B
+
+  Packet 3, generator sequence 12117, payload (21 bytes):
+    hex:   97 54 9A 33 33 33 33 33 33 33 33 33 33 33 55 C9 9C F9 68 AF 07
+    ascii: .T.33333333333U...h..
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D001597549A333333333333333333333355C99CF968AF0786D7

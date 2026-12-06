@@ -1,0 +1,31 @@
+SX1276 test transmitter, VARIATIONS entry 192: 4-FSK 4800 D7200  (poor signal level)
+
+File: 192.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 64000 samples/s
+Center frequency (0 Hz in the file): 914.074600 MHz
+Length: 68864 complex samples (1.076 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 3.7 dB.
+  Below 2.048 MS/s this is the P4's own decimated, low-pass filtered stream, as its I/Q history stores it.
+
+Transmitter: Semtech SX1276 (ESP32 signal generator), set to 914.090000 MHz, 2 dBm (PA_BOOST)
+
+Modulation: 4-FSK (4 tones, 2 bits per symbol)
+Symbol rate: 4800 baud
+Tones: 4 evenly spaced from -7200 Hz to +7200 Hz around the carrier (4800 Hz apart)
+Tone order: natural (by value): counting tones from the lowest, tone n carries the symbol value n
+  Synthesized: the SX1276 sends a bare carrier and its frequency register is rewritten each symbol (constant
+  envelope; steps settle through the PLL; timing from a busy-wait loop, so a little jitter).
+
+Frame on air, in order:
+  preamble: 8 bytes of 0xAA
+  sync word: 2D D4 A7 39
+  payload
+Line code: NRZ, most significant bit first
+
+Payload sent (28 bytes):
+  hex:   46 41 42 4C 45 20 34 2D 46 53 4B 20 34 38 30 30 20 44 37 32 30 30 20 23 30 30 30 36
+  ascii: FABLE 4-FSK 4800 D7200 #0006
+  (the payload field only; preamble, sync word, length, address and CRC are not included)
+
+The recording holds one frame, sent once, somewhere in it.

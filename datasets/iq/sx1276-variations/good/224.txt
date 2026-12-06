@@ -1,0 +1,29 @@
+SX1276 test transmitter, VARIATIONS entry 224: LORA SF6 10.4K  (good signal level)
+
+File: 224.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 32000 samples/s
+Center frequency (0 Hz in the file): 914.074100 MHz
+Length: 45696 complex samples (1.428 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 33.8 dB.
+  Below 2.048 MS/s this is the P4's own decimated, low-pass filtered stream, as its I/Q history stores it.
+
+Transmitter: Semtech SX1276 (ESP32 signal generator), set to 914.090000 MHz, 2 dBm (PA_BOOST)
+
+Modulation: LoRa (chirp spread spectrum, the SX1276's own modem)
+Spreading factor: SF6
+Bandwidth: 10416.7 Hz
+Coding rate: 4/5
+Sync word: 0x12
+Header: implicit (no header on air)
+Payload CRC: on
+I/Q: normal (up-chirps)
+Preamble: 8 symbols
+Low data rate optimization: automatic (on when a symbol lasts over 16 ms)
+
+Payload sent (26 bytes):
+  hex:   46 41 42 4C 45 20 4C 4F 52 41 20 53 46 36 20 31 30 2E 34 4B 20 23 30 30 30 31
+  ascii: FABLE LORA SF6 10.4K #0001
+  (the payload field only; preamble, sync word, length, address and CRC are not included)
+
+The recording holds one frame, sent once, somewhere in it.

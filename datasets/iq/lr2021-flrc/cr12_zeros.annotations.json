@@ -1,0 +1,122 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 1247227,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=260 cr=2 hex=000000000000 count=2 interval=300",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 918000000,
+    "flrc:bursts": [
+      {
+        "start": 484162,
+        "end": 486322,
+        "ms": 1.055,
+        "peak_code": 17.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.5
+      },
+      {
+        "start": 1311560,
+        "end": 1313720,
+        "ms": 1.055,
+        "peak_code": 17.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.4
+      }
+    ],
+    "flrc:sent_at_unix": 1794893082.1218214
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 484259,
+      "core:sample_count": 1962,
+      "core:freq_lower_edge": 917843346,
+      "core:freq_upper_edge": 918155346,
+      "core:label": "FLRC 260k CR 1/2 len 6 OK",
+      "core:comment": "seq 4619 payload 000000000000",
+      "flrc:air_hex": "2d014b1d0006000000000000f316",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 27.1,
+      "flrc:marks": {
+        "agc_preamble_start": 484259.0,
+        "preamble21_start": 484448.1,
+        "sync_start": 484613.5,
+        "body_start": 484865.5,
+        "payload_start": 485117.6,
+        "crc_start": 485873.8,
+        "end": 486220.4
+      }
+    },
+    {
+      "core:sample_start": 1311658,
+      "core:sample_count": 1962,
+      "core:freq_lower_edge": 917843363,
+      "core:freq_upper_edge": 918155363,
+      "core:label": "FLRC 260k CR 1/2 len 6 OK",
+      "core:comment": "seq 4620 payload 000000000000",
+      "flrc:air_hex": "2d014b1d0006000000000000f316",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 26.9,
+      "flrc:marks": {
+        "agc_preamble_start": 1311658.5,
+        "preamble21_start": 1311847.6,
+        "sync_start": 1312013.0,
+        "body_start": 1312265.0,
+        "payload_start": 1312517.1,
+        "crc_start": 1313273.3,
+        "end": 1313619.9
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 4619,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 260,
+      "cr": "1/2",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "000000000000"
+    },
+    {
+      "event": "tx",
+      "seq": 4620,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 260,
+      "cr": "1/2",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "000000000000"
+    }
+  ]
+}

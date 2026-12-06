@@ -1,0 +1,29 @@
+SX1276 test transmitter, VARIATIONS entry 176: OOK 2400 RAMP 3400US  (poor signal level)
+
+File: 176.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 32000 samples/s
+Center frequency (0 Hz in the file): 914.074100 MHz
+Length: 35456 complex samples (1.108 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 3.7 dB.
+  Below 2.048 MS/s this is the P4's own decimated, low-pass filtered stream, as its I/Q history stores it.
+
+Transmitter: Semtech SX1276 (ESP32 signal generator), set to 914.090000 MHz, 2 dBm (PA_BOOST)
+
+Modulation: OOK (on-off keying, the SX1276's own modulator)
+Bit rate: 2400 bit/s
+Shaping: none (hard keyed)
+
+Frame on air, in order:
+  preamble: 8 bytes of 0xAA
+  sync word: 2D D4 A7 39
+  payload
+Line code: NRZ, most significant bit first
+PA ramp: 3400 us (default 40)
+
+Payload sent (32 bytes):
+  hex:   46 41 42 4C 45 20 4F 4F 4B 20 32 34 30 30 20 52 41 4D 50 20 33 34 30 30 55 53 20 23 30 30 30 37
+  ascii: FABLE OOK 2400 RAMP 3400US #0007
+  (the payload field only; preamble, sync word, length, address and CRC are not included)
+
+The recording holds one frame, sent once, somewhere in it.

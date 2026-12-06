@@ -1,0 +1,57 @@
+{
+  "rate": 64000,
+  "loHz": 914078000,
+  "lowHz": 914056220,
+  "highHz": 914091980,
+  "boxes": {
+    "tight": {
+      "lowHz": 914056220,
+      "highHz": 914091980
+    },
+    "roomy": {
+      "lowHz": 914055700,
+      "highHz": 914092500
+    }
+  },
+  "settings": {},
+  "index": 157,
+  "label": "2-FSK 4800 D10000 CRC CCITT",
+  "sentHex": "4641424c4520322d46534b20343830302044313030303020435243204343495454202330303032",
+  "variation": {
+    "index": 157,
+    "mode": "fsk",
+    "label": "2-FSK 4800 D10000 CRC CCITT",
+    "baud": 4800,
+    "deviation_hz": 10000,
+    "shaping": 0,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 8,
+    "crc": "ccitt",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "2dd4a739",
+    "sf": 0,
+    "bandwidth_hz": 0,
+    "cr": 0,
+    "sync": 0,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 0,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 50000,
+  "viewCenterHz": 914078000,
+  "carrierHz": 914074100,
+  "lines": [
+    914094000
+  ],
+  "gain": 338,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

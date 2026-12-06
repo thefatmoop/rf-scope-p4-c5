@@ -1,0 +1,37 @@
+LR2021 FLRC generator, command `tx br=260 cr=2 count=1 hex=53e03fd08456 crc=3 ; tx br=260 cr=2 count=1 hex=e940c820372ac77e00000000000000000000000000000000000000000000000000000000000000000000132e98928de96994fb56f41f7b crc=3 ; tx br=260 cr=2 count=1 hex=9e2159543cc5dbe948df918808de0bd14b29465ea9c605bb06e77b05a7b4ad66dbb1cccccccccccccccccccccccc986d3f33b74509734cb45d4fd0beb07e crc=3`
+
+File: vary_27_br260_cr12_crc3.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 260 kb/s (on air, before coding is removed)
+Coding rate: 1/2 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 2D014B1D (32 bits)
+CRC: 3 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 3 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 12229, payload (6 bytes):
+    hex:   53 E0 3F D0 84 56
+    ascii: S.?..V
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D000653E03FD084569B33BE
+
+  Packet 2, generator sequence 12230, payload (55 bytes):
+    hex:   E9 40 C8 20 37 2A C7 7E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 13 2E 98 92 8D E9 69 94 FB 56 F4 1F 7B
+    ascii: .@. 7*.~........................................i..V..{
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D0037E940C820372AC77E00000000000000000000000000000000000000000000000000000000000000000000132E98928DE96994FB56F41F7BF0B164
+
+  Packet 3, generator sequence 12231, payload (62 bytes):
+    hex:   9E 21 59 54 3C C5 DB E9 48 DF 91 88 08 DE 0B D1 4B 29 46 5E A9 C6 05 BB 06 E7 7B 05 A7 B4 AD 66 DB B1 CC CC CC CC CC CC CC CC CC CC CC CC 98 6D 3F 33 B7 45 09 73 4C B4 5D 4F D0 BE B0 7E
+    ascii: .!YT<...H.......K)F^......{....f...............m?3.E.sL.]O...~
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D003E9E2159543CC5DBE948DF918808DE0BD14B29465EA9C605BB06E77B05A7B4AD66DBB1CCCCCCCCCCCCCCCCCCCCCCCC986D3F33B74509734CB45D4FD0BEB07E7CD5B5

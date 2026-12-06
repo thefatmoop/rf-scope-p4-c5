@@ -1,0 +1,122 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 1165842,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=260 cr=4 crc=4 hex=DEADBEEFCAFE count=2 interval=300",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 918000000,
+    "flrc:bursts": [
+      {
+        "start": 438880,
+        "end": 440442,
+        "ms": 0.763,
+        "peak_code": 18.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.4
+      },
+      {
+        "start": 1153626,
+        "end": 1155189,
+        "ms": 0.763,
+        "peak_code": 17.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.4
+      }
+    ],
+    "flrc:sent_at_unix": 1794893000.690323
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 438978,
+      "core:sample_count": 1363,
+      "core:freq_lower_edge": 917843342,
+      "core:freq_upper_edge": 918155342,
+      "core:label": "FLRC 260k CR 1/1 len 6 OK",
+      "core:comment": "seq 4614 payload deadbeefcafe",
+      "flrc:air_hex": "2d014b1d0006deadbeefcafe07d8a2b7",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 27.1,
+      "flrc:marks": {
+        "agc_preamble_start": 438978.0,
+        "preamble21_start": 439167.1,
+        "sync_start": 439332.5,
+        "body_start": 439584.5,
+        "payload_start": 439710.6,
+        "crc_start": 440088.7,
+        "end": 440340.7
+      }
+    },
+    {
+      "core:sample_start": 1153725,
+      "core:sample_count": 1363,
+      "core:freq_lower_edge": 917843367,
+      "core:freq_upper_edge": 918155367,
+      "core:label": "FLRC 260k CR 1/1 len 6 OK",
+      "core:comment": "seq 4615 payload deadbeefcafe",
+      "flrc:air_hex": "2d014b1d0006deadbeefcafe07d8a2b7",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 27.0,
+      "flrc:marks": {
+        "agc_preamble_start": 1153725.0,
+        "preamble21_start": 1153914.0,
+        "sync_start": 1154079.5,
+        "body_start": 1154331.5,
+        "payload_start": 1154457.6,
+        "crc_start": 1154835.6,
+        "end": 1155087.7
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 4614,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 260,
+      "cr": "1/1",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "deadbeefcafe"
+    },
+    {
+      "event": "tx",
+      "seq": 4615,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 260,
+      "cr": "1/1",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "deadbeefcafe"
+    }
+  ]
+}

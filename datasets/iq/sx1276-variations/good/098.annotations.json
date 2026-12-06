@@ -1,0 +1,55 @@
+{
+  "rate": 32000,
+  "loHz": 914074100,
+  "lowHz": 914070020,
+  "highHz": 914078180,
+  "boxes": {
+    "tight": {
+      "lowHz": 914070020,
+      "highHz": 914078180
+    },
+    "roomy": {
+      "lowHz": 914069300,
+      "highHz": 914078900
+    }
+  },
+  "settings": {},
+  "index": 98,
+  "label": "GMSK 1200 BT0.5",
+  "sentHex": "4641424c4520474d534b2031323030204254302e35202330303034",
+  "variation": {
+    "index": 98,
+    "mode": "gmsk",
+    "label": "GMSK 1200 BT0.5",
+    "baud": 1200,
+    "deviation_hz": 300,
+    "shaping": 5,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 8,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "2dd4a739",
+    "sf": 0,
+    "bandwidth_hz": 0,
+    "cr": 0,
+    "sync": 0,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 0,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 25000,
+  "viewCenterHz": 914074100,
+  "carrierHz": 914074100,
+  "lines": [],
+  "gain": 338,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

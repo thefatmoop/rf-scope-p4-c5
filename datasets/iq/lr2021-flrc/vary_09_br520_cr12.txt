@@ -1,0 +1,37 @@
+LR2021 FLRC generator, command `tx br=520 cr=2 count=1 hex=6f7665722062 ; tx br=520 cr=2 count=1 hex=6f766572206c617a ; tx br=520 cr=2 count=1 hex=065005d6abe186c05cb3aff5f2ef86c11fd17068a2f34515eda4a26a89c92508eb6535cd7619508609a1d4d8e6ab8c1a0785a054d6ce299b264f5ef241f9fbf3abf17fe2f5f596c60b401a5308cd4c85f7d900cdabdd8777c086`
+
+File: vary_09_br520_cr12.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 520 kb/s (on air, before coding is removed)
+Coding rate: 1/2 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 2D014B1D (32 bits)
+CRC: 2 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 3 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 12154, payload (6 bytes):
+    hex:   6F 76 65 72 20 62
+    ascii: over b
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00066F76657220629F31
+
+  Packet 2, generator sequence 12155, payload (8 bytes):
+    hex:   6F 76 65 72 20 6C 61 7A
+    ascii: over laz
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00086F766572206C617A2748
+
+  Packet 3, generator sequence 12156, payload (90 bytes):
+    hex:   06 50 05 D6 AB E1 86 C0 5C B3 AF F5 F2 EF 86 C1 1F D1 70 68 A2 F3 45 15 ED A4 A2 6A 89 C9 25 08 EB 65 35 CD 76 19 50 86 09 A1 D4 D8 E6 AB 8C 1A 07 85 A0 54 D6 CE 29 9B 26 4F 5E F2 41 F9 FB F3 AB F1 7F E2 F5 F5 96 C6 0B 40 1A 53 08 CD 4C 85 F7 D9 00 CD AB DD 87 77 C0 86
+    ascii: .P......\.........ph..E....j..%..e5.v.P............T..).&O^.A............@.S..L........w..
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D005A065005D6ABE186C05CB3AFF5F2EF86C11FD17068A2F34515EDA4A26A89C92508EB6535CD7619508609A1D4D8E6AB8C1A0785A054D6CE299B264F5EF241F9FBF3ABF17FE2F5F596C60B401A5308CD4C85F7D900CDABDD8777C08622BE

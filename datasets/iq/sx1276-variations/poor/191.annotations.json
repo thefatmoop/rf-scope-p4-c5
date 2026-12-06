@@ -1,0 +1,57 @@
+{
+  "rate": 64000,
+  "loHz": 914074100,
+  "lowHz": 914061020,
+  "highHz": 914087180,
+  "boxes": {
+    "tight": {
+      "lowHz": 914061020,
+      "highHz": 914087180
+    },
+    "roomy": {
+      "lowHz": 914059600,
+      "highHz": 914088600
+    }
+  },
+  "settings": {},
+  "index": 191,
+  "label": "4-FSK 2400 D7200 GRAY",
+  "sentHex": "4641424c4520342d46534b20323430302044373230302047524159202330303036",
+  "variation": {
+    "index": 191,
+    "mode": "fsk4",
+    "label": "4-FSK 2400 D7200 GRAY",
+    "baud": 2400,
+    "deviation_hz": 7200,
+    "shaping": 1,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 8,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "2dd4a739",
+    "sf": 0,
+    "bandwidth_hz": 0,
+    "cr": 0,
+    "sync": 0,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 0,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 50000,
+  "viewCenterHz": 914074100,
+  "carrierHz": 914074100,
+  "lines": [
+    914090100
+  ],
+  "gain": 37,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

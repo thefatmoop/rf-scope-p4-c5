@@ -1,0 +1,55 @@
+{
+  "rate": 32000,
+  "loHz": 914074100,
+  "lowHz": 914067500,
+  "highHz": 914080700,
+  "boxes": {
+    "tight": {
+      "lowHz": 914067500,
+      "highHz": 914080700
+    },
+    "roomy": {
+      "lowHz": 914065100,
+      "highHz": 914083100
+    }
+  },
+  "settings": {},
+  "index": 8,
+  "label": "2-FSK 1200 D2400",
+  "sentHex": "4641424c4520322d46534b2031323030204432343030202330303434",
+  "variation": {
+    "index": 8,
+    "mode": "fsk",
+    "label": "2-FSK 1200 D2400",
+    "baud": 1200,
+    "deviation_hz": 2400,
+    "shaping": 0,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 8,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "2dd4a739",
+    "sf": 0,
+    "bandwidth_hz": 0,
+    "cr": 0,
+    "sync": 0,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 0,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 25000,
+  "viewCenterHz": 914074100,
+  "carrierHz": 914074100,
+  "lines": [],
+  "gain": 37,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

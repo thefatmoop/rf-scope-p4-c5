@@ -1,0 +1,37 @@
+LR2021 FLRC generator, command `tx br=260 cr=3 count=1 hex=3403ca29bb80a9fd7c8d3c0388824668520f8b18456de66493e3f937ba8c4eb20d28e10156e5afda187e8792f8396d82687878efcefd7b2e8826f9f686140469d9c6fcdd1be2ef1ddffc3759a9e4d5d0c834211f5abb5bc2926fbe87ca2f344925f7513e1d5ae2f1471c8385982d5634e9a9b3 ; tx br=260 cr=3 count=1 hex=1b443185275f89dd ; tx br=260 cr=3 count=1 hex=7833040a1ff8a34632a56bde269749a045c2f09e1f4de5b30e2dc136aadb20b6d12962be11d5531269bfcea0e2dee8a089d67e930cacbae731e878bf00000000000000000000000000000000000000000000eb8fd0e280413b419a7e872e20c59f8a5c70831c46a9849776dce8146c0cda2bdb40bc3d4e1e9b2f30`
+
+File: vary_02_br260_cr34.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 260 kb/s (on air, before coding is removed)
+Coding rate: 3/4 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 2D014B1D (32 bits)
+CRC: 2 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 3 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 12121, payload (115 bytes):
+    hex:   34 03 CA 29 BB 80 A9 FD 7C 8D 3C 03 88 82 46 68 52 0F 8B 18 45 6D E6 64 93 E3 F9 37 BA 8C 4E B2 0D 28 E1 01 56 E5 AF DA 18 7E 87 92 F8 39 6D 82 68 78 78 EF CE FD 7B 2E 88 26 F9 F6 86 14 04 69 D9 C6 FC DD 1B E2 EF 1D DF FC 37 59 A9 E4 D5 D0 C8 34 21 1F 5A BB 5B C2 92 6F BE 87 CA 2F 34 49 25 F7 51 3E 1D 5A E2 F1 47 1C 83 85 98 2D 56 34 E9 A9 B3
+    ascii: 4..)....|.<...FhR...Em.d...7..N..(..V....~...9m.hxx...{..&.....i..........7Y.....4!.Z.[..o.../4I%.Q>.Z..G....-V4...
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00733403CA29BB80A9FD7C8D3C0388824668520F8B18456DE66493E3F937BA8C4EB20D28E10156E5AFDA187E8792F8396D82687878EFCEFD7B2E8826F9F686140469D9C6FCDD1BE2EF1DDFFC3759A9E4D5D0C834211F5ABB5BC2926FBE87CA2F344925F7513E1D5AE2F1471C8385982D5634E9A9B3CFAA
+
+  Packet 2, generator sequence 12122, payload (8 bytes):
+    hex:   1B 44 31 85 27 5F 89 DD
+    ascii: .D1.'_..
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00081B443185275F89DD18CC
+
+  Packet 3, generator sequence 12123, payload (123 bytes):
+    hex:   78 33 04 0A 1F F8 A3 46 32 A5 6B DE 26 97 49 A0 45 C2 F0 9E 1F 4D E5 B3 0E 2D C1 36 AA DB 20 B6 D1 29 62 BE 11 D5 53 12 69 BF CE A0 E2 DE E8 A0 89 D6 7E 93 0C AC BA E7 31 E8 78 BF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 EB 8F D0 E2 80 41 3B 41 9A 7E 87 2E 20 C5 9F 8A 5C 70 83 1C 46 A9 84 97 76 DC E8 14 6C 0C DA 2B DB 40 BC 3D 4E 1E 9B 2F 30
+    ascii: x3.....F2.k.&.I.E....M...-.6.. ..)b...S.i.........~.....1.x............................A;A.~.. ...\p..F...v...l..+.@.=N../0
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D007B7833040A1FF8A34632A56BDE269749A045C2F09E1F4DE5B30E2DC136AADB20B6D12962BE11D5531269BFCEA0E2DEE8A089D67E930CACBAE731E878BF00000000000000000000000000000000000000000000EB8FD0E280413B419A7E872E20C59F8A5C70831C46A9849776DCE8146C0CDA2BDB40BC3D4E1E9B2F305AEC

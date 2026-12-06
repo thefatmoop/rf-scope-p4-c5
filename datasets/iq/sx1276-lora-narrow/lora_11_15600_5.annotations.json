@@ -1,0 +1,33 @@
+{
+  "rate": 32000,
+  "loHz": 914985400,
+  "lowHz": 914974400,
+  "highHz": 914996400,
+  "tx": {
+    "event": "tx",
+    "ok": true,
+    "mode": "lora",
+    "sequence": 55,
+    "frequency_hz": 915000000,
+    "power_dbm": 2,
+    "baud": 0,
+    "deviation_hz": 0,
+    "shaping": 0,
+    "sf": 11,
+    "bandwidth_hz": 15600,
+    "cr": 5,
+    "sync": 18,
+    "implicit": false,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "iq_inverted": false,
+    "lora_crc": true,
+    "ldro": -1,
+    "lora_preamble": 8,
+    "at_ms": 2840133,
+    "took_ms": 6611,
+    "payload": "4641424c454c377856341200ff55aa0ff033cc9abc3d4d4f4b"
+  },
+  "setup": []
+}

@@ -1,0 +1,29 @@
+SX1276 test transmitter, command `lora 11 15600 5` (one frame)
+
+File: lora_11_15600_5.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 32000 samples/s
+Center frequency (0 Hz in the file): 914.985400 MHz
+Length: 234624 complex samples (7.332 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 28.0 dB.
+  Below 2.048 MS/s this is the P4's own decimated, low-pass filtered stream, as its I/Q history stores it.
+  Cut to the time and band a person had boxed on the waterfall; still the P4's stored stream.
+
+Transmitter: Semtech SX1276 (ESP32 signal generator), set to 915.000000 MHz, 2 dBm
+
+Modulation: LoRa (chirp spread spectrum, the SX1276's own modem)
+Spreading factor: SF11
+Bandwidth: 15625 Hz
+Coding rate: 4/5
+Sync word: 0x12
+Header: explicit
+Payload CRC: on
+I/Q: normal (up-chirps)
+Preamble: 8 symbols
+Low data rate optimization: automatic (on when a symbol lasts over 16 ms)
+
+Payload sent (25 bytes):
+  hex:   46 41 42 4C 45 4C 37 78 56 34 12 00 FF 55 AA 0F F0 33 CC 9A BC 3D 4D 4F 4B
+  ascii: FABLEL7xV4...U...3...=MOK
+  Payload layout: 'FABLE', 'L', a sequence byte, a fixed 14-byte pattern, a CRC-16/CCITT of the first
+  21 bytes, then 'OK'.

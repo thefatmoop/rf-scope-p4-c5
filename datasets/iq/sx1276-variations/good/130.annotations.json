@@ -1,0 +1,55 @@
+{
+  "rate": 32000,
+  "loHz": 914074100,
+  "lowHz": 914066780,
+  "highHz": 914081420,
+  "boxes": {
+    "tight": {
+      "lowHz": 914066780,
+      "highHz": 914081420
+    },
+    "roomy": {
+      "lowHz": 914063900,
+      "highHz": 914084300
+    }
+  },
+  "settings": {},
+  "index": 130,
+  "label": "OOK 2400",
+  "sentHex": "4641424c45204f4f4b2032343030202330303033",
+  "variation": {
+    "index": 130,
+    "mode": "ook",
+    "label": "OOK 2400",
+    "baud": 2400,
+    "deviation_hz": 0,
+    "shaping": 0,
+    "coding": "nrz",
+    "ook_shape": 0,
+    "preamble": "aa",
+    "preamble_bytes": 8,
+    "crc": "off",
+    "length_mode": "fixed",
+    "address": -1,
+    "sync_word": "2dd4a739",
+    "sf": 0,
+    "bandwidth_hz": 0,
+    "cr": 0,
+    "sync": 0,
+    "implicit": false,
+    "iq_inverted": false,
+    "lora_crc": true,
+    "lora_preamble": 0,
+    "ldro": -1,
+    "hop_period": 0,
+    "carrier_ms": 0,
+    "ramp_us": 40
+  },
+  "span": 25000,
+  "viewCenterHz": 914074100,
+  "carrierHz": 914074100,
+  "lines": [],
+  "gain": 338,
+  "txPower": 2,
+  "frequencyHz": 914090000
+}

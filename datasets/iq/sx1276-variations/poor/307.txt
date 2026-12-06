@@ -1,0 +1,18 @@
+SX1276 test transmitter, VARIATIONS entry 307: CW 200 MS  (poor signal level)
+
+File: 307.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 32000 samples/s
+Center frequency (0 Hz in the file): 914.074100 MHz
+Length: 33920 complex samples (1.060 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 3.7 dB.
+  Below 2.048 MS/s this is the P4's own decimated, low-pass filtered stream, as its I/Q history stores it.
+
+Transmitter: Semtech SX1276 (ESP32 signal generator), set to 914.090000 MHz, 2 dBm (PA_BOOST)
+
+Modulation: none. An unmodulated carrier (CW).
+Carrier on for 200 ms
+
+No data: a bare carrier.
+
+The recording holds one carrier burst, somewhere in it.

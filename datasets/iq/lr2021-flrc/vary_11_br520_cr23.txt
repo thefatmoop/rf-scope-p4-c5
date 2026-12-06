@@ -1,0 +1,37 @@
+LR2021 FLRC generator, command `tx br=520 cr=5 count=1 hex=c9f9083cdf77 ; tx br=520 cr=5 count=1 hex=9849bf95f15110431ab929df3feb1fbdbaaf66b6878a605c63c64f0b9e3f157c532f30faf24517558f4a50a1c0ffffffffffffffffffffffffffffffffffffffffffffffffffff88d650e14be5ec2b9652fae4910de9e7a66feb21de3e29d06b15fb741f9cec95455a1bd4fc740dd135c8aeef170f73318df27eb2c896e2 ; tx br=520 cr=5 count=1 hex=7061636b6574203031323334353637383920464c524320746573742062726f776e207061636b65742074657374204c5232303231204c5232303231203031323334353637383920666f7820464c5243206a756d707320666f78206f766572203031323334353637383920464c52`
+
+File: vary_11_br520_cr23.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 520 kb/s (on air, before coding is removed)
+Coding rate: 2/3 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 2D014B1D (32 bits)
+CRC: 2 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 3 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 12163, payload (6 bytes):
+    hex:   C9 F9 08 3C DF 77
+    ascii: ...<.w
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D0006C9F9083CDF7702F7
+
+  Packet 2, generator sequence 12164, payload (126 bytes):
+    hex:   98 49 BF 95 F1 51 10 43 1A B9 29 DF 3F EB 1F BD BA AF 66 B6 87 8A 60 5C 63 C6 4F 0B 9E 3F 15 7C 53 2F 30 FA F2 45 17 55 8F 4A 50 A1 C0 FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 88 D6 50 E1 4B E5 EC 2B 96 52 FA E4 91 0D E9 E7 A6 6F EB 21 DE 3E 29 D0 6B 15 FB 74 1F 9C EC 95 45 5A 1B D4 FC 74 0D D1 35 C8 AE EF 17 0F 73 31 8D F2 7E B2 C8 96 E2
+    ascii: .I...Q.C..).?.....f...`\c.O..?.|S/0..E.U.JP..............................P.K..+.R.......o.!.>).k..t....EZ...t..5.....s1..~....
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D007E9849BF95F15110431AB929DF3FEB1FBDBAAF66B6878A605C63C64F0B9E3F157C532F30FAF24517558F4A50A1C0FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF88D650E14BE5EC2B9652FAE4910DE9E7A66FEB21DE3E29D06B15FB741F9CEC95455A1BD4FC740DD135C8AEEF170F73318DF27EB2C896E295BB
+
+  Packet 3, generator sequence 12165, payload (109 bytes):
+    hex:   70 61 63 6B 65 74 20 30 31 32 33 34 35 36 37 38 39 20 46 4C 52 43 20 74 65 73 74 20 62 72 6F 77 6E 20 70 61 63 6B 65 74 20 74 65 73 74 20 4C 52 32 30 32 31 20 4C 52 32 30 32 31 20 30 31 32 33 34 35 36 37 38 39 20 66 6F 78 20 46 4C 52 43 20 6A 75 6D 70 73 20 66 6F 78 20 6F 76 65 72 20 30 31 32 33 34 35 36 37 38 39 20 46 4C 52
+    ascii: packet 0123456789 FLRC test brown packet test LR2021 LR2021 0123456789 fox FLRC jumps fox over 0123456789 FLR
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D006D7061636B6574203031323334353637383920464C524320746573742062726F776E207061636B65742074657374204C5232303231204C5232303231203031323334353637383920666F7820464C5243206A756D707320666F78206F766572203031323334353637383920464C5241A3

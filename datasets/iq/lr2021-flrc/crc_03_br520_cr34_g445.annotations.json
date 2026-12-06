@@ -1,0 +1,125 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 3786934,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=520 cr=3 count=2 interval=300 hex=c0ffee000000 sync=a5c3e10f pre=8",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 918000000,
+    "flrc:tx_freq_hz": 918000000,
+    "flrc:offset_hz": -128000,
+    "flrc:bitrate": 520000,
+    "flrc:bursts": [
+      {
+        "start": 839067,
+        "end": 839951,
+        "ms": 0.432,
+        "peak_code": 18.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.2
+      },
+      {
+        "start": 1451413,
+        "end": 1452297,
+        "ms": 0.432,
+        "peak_code": 16.5,
+        "clip_frac": 0.0,
+        "snr_db": 24.2
+      }
+    ],
+    "flrc:sent_at_unix": 1794895622.0426297
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 839160,
+      "core:sample_count": 694,
+      "core:freq_lower_edge": 917687388,
+      "core:freq_upper_edge": 918311388,
+      "core:label": "FLRC 520k CR 3/4 len 6 OK",
+      "core:comment": "seq 4739 payload c0ffee000000",
+      "flrc:air_hex": "a5c3e10f0006c0ffee0000002815",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 24.2,
+      "flrc:marks": {
+        "agc_preamble_start": 839160.3,
+        "preamble21_start": 839191.8,
+        "sync_start": 839274.5,
+        "body_start": 839400.5,
+        "payload_start": 839484.5,
+        "crc_start": 839736.6,
+        "end": 839853.4
+      }
+    },
+    {
+      "core:sample_start": 1451505,
+      "core:sample_count": 694,
+      "core:freq_lower_edge": 917687321,
+      "core:freq_upper_edge": 918311321,
+      "core:label": "FLRC 520k CR 3/4 len 6 OK",
+      "core:comment": "seq 4740 payload c0ffee000000",
+      "flrc:air_hex": "a5c3e10f0006c0ffee0000002815",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 24.0,
+      "flrc:marks": {
+        "agc_preamble_start": 1451505.5,
+        "preamble21_start": 1451537.0,
+        "sync_start": 1451619.7,
+        "body_start": 1451745.7,
+        "payload_start": 1451829.8,
+        "crc_start": 1452081.8,
+        "end": 1452198.7
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 4739,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 520,
+      "cr": "3/4",
+      "preamble_bits": 8,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "a5c3e10f",
+      "payload_hex": "c0ffee000000"
+    },
+    {
+      "event": "tx",
+      "seq": 4740,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 520,
+      "cr": "3/4",
+      "preamble_bits": 8,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "a5c3e10f",
+      "payload_hex": "c0ffee000000"
+    }
+  ]
+}

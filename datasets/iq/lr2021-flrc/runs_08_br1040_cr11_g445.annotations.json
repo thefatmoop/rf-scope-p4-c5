@@ -1,0 +1,125 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 14765616,
+      "centerHz": 917872000,
+      "span": 1600000,
+      "loHz": 918000000
+    },
+    "flrc:tx_command": "tx br=1040 cr=4 count=2 interval=300 hex=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff crc=4 pre=32",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 917872000,
+    "flrc:tx_freq_hz": 918000000,
+    "flrc:offset_hz": 0,
+    "flrc:bitrate": 1040000,
+    "flrc:bursts": [
+      {
+        "start": 773688,
+        "end": 776140,
+        "ms": 1.197,
+        "peak_code": 20.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.3
+      },
+      {
+        "start": 1396270,
+        "end": 1398721,
+        "ms": 1.197,
+        "peak_code": 20.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.3
+      }
+    ],
+    "flrc:sent_at_unix": 1794906600.9968202
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918000000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 773779,
+      "core:sample_count": 2264,
+      "core:freq_lower_edge": 917375686,
+      "core:freq_upper_edge": 918623686,
+      "core:label": "FLRC 1040k CR 1/1 len 127 OK",
+      "core:comment": "seq 12096 payload ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "flrc:air_hex": "2d014b1d007fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff37c08cfc",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 21.7,
+      "flrc:marks": {
+        "agc_preamble_start": 773779.5,
+        "preamble21_start": 773842.5,
+        "sync_start": 773883.9,
+        "body_start": 773946.9,
+        "payload_start": 773978.4,
+        "crc_start": 775979.1,
+        "end": 776042.2
+      }
+    },
+    {
+      "core:sample_start": 1396362,
+      "core:sample_count": 2263,
+      "core:freq_lower_edge": 917375636,
+      "core:freq_upper_edge": 918623636,
+      "core:label": "FLRC 1040k CR 1/1 len 127 OK",
+      "core:comment": "seq 12097 payload ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "flrc:air_hex": "2d014b1d007fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff37c08cfc",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 21.7,
+      "flrc:marks": {
+        "agc_preamble_start": 1396362.0,
+        "preamble21_start": 1396425.0,
+        "sync_start": 1396466.4,
+        "body_start": 1396529.4,
+        "payload_start": 1396560.9,
+        "crc_start": 1398561.6,
+        "end": 1398624.7
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 12096,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 1040,
+      "cr": "1/1",
+      "preamble_bits": 32,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "event": "tx",
+      "seq": 12097,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 1040,
+      "cr": "1/1",
+      "preamble_bits": 32,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ]
+}

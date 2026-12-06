@@ -1,0 +1,169 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 15962884,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=520 cr=2 count=1 hex=ad09f2bcdbe5 crc=4 ; tx br=520 cr=2 count=1 hex=303132333435363738392062726f776e2030313233343536373839203031323334353637383920464c5243204c523230323120646f67206c617a7920746865206c617a79207465737420666f78207061636b6574207465737420717569636b20464c5243206c617a crc=4 ; tx br=520 cr=2 count=1 hex=6edef7ae75b56b39bd01792066b0a4e160df5021591f6c0e07ea8503e5fb32ab3a53b207aef7d835de2ad4a0ee3f0c4e6558f94dc4b6c1cb8497f01bbfaaabcdb82e76aedd5bf3283441ad8d404edff52550fc20a1633d4664539edffa7709cc crc=4",
+    "flrc:gain_tenths_db": 445,
+    "flrc:center_hz": 918000000,
+    "flrc:tx_freq_hz": 918000000,
+    "flrc:offset_hz": -128000,
+    "flrc:bitrate": 520000,
+    "flrc:bursts": [
+      {
+        "start": 5176,
+        "end": 6481,
+        "ms": 0.637,
+        "peak_code": 19.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.0
+      },
+      {
+        "start": 439376,
+        "end": 446854,
+        "ms": 3.651,
+        "peak_code": 19.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.2
+      },
+      {
+        "start": 1328159,
+        "end": 1335132,
+        "ms": 3.405,
+        "peak_code": 19.5,
+        "clip_frac": 0.0,
+        "snr_db": 25.2
+      }
+    ],
+    "flrc:sent_at_unix": 1794907797.8704722
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 5271,
+      "core:sample_count": 1108,
+      "core:freq_lower_edge": 917687338,
+      "core:freq_upper_edge": 918311338,
+      "core:label": "FLRC 520k CR 1/2 len 6 OK",
+      "core:comment": "seq 12232 payload ad09f2bcdbe5",
+      "flrc:air_hex": "2d014b1d0006ad09f2bcdbe5c105dbb8",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 24.3,
+      "flrc:marks": {
+        "agc_preamble_start": 5271.8,
+        "preamble21_start": 5366.3,
+        "sync_start": 5449.0,
+        "body_start": 5575.0,
+        "payload_start": 5701.0,
+        "crc_start": 6079.1,
+        "end": 6378.5
+      }
+    },
+    {
+      "core:sample_start": 439471,
+      "core:sample_count": 7283,
+      "core:freq_lower_edge": 917687297,
+      "core:freq_upper_edge": 918311297,
+      "core:label": "FLRC 520k CR 1/2 len 104 OK",
+      "core:comment": "seq 12233 payload 303132333435363738392062726f776e2030313233343536373839203031323334353637383920464c5243204c523230323120646f67206c617a7920746865206c617a79207465737420666f78207061636b6574207465737420717569636b20464c5243206c617a",
+      "flrc:air_hex": "2d014b1d0068303132333435363738392062726f776e2030313233343536373839203031323334353637383920464c5243204c523230323120646f67206c617a7920746865206c617a79207465737420666f78207061636b6574207465737420717569636b20464c5243206c617a08b58346",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 24.7,
+      "flrc:marks": {
+        "agc_preamble_start": 439471.0,
+        "preamble21_start": 439565.5,
+        "sync_start": 439648.2,
+        "body_start": 439774.3,
+        "payload_start": 439900.3,
+        "crc_start": 446453.9,
+        "end": 446753.2
+      }
+    },
+    {
+      "core:sample_start": 1328253,
+      "core:sample_count": 6779,
+      "core:freq_lower_edge": 917687313,
+      "core:freq_upper_edge": 918311313,
+      "core:label": "FLRC 520k CR 1/2 len 96 OK",
+      "core:comment": "seq 12234 payload 6edef7ae75b56b39bd01792066b0a4e160df5021591f6c0e07ea8503e5fb32ab3a53b207aef7d835de2ad4a0ee3f0c4e6558f94dc4b6c1cb8497f01bbfaaabcdb82e76aedd5bf3283441ad8d404edff52550fc20a1633d4664539edffa7709cc",
+      "flrc:air_hex": "2d014b1d00606edef7ae75b56b39bd01792066b0a4e160df5021591f6c0e07ea8503e5fb32ab3a53b207aef7d835de2ad4a0ee3f0c4e6558f94dc4b6c1cb8497f01bbfaaabcdb82e76aedd5bf3283441ad8d404edff52550fc20a1633d4664539edffa7709cc0637f076",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": 24.7,
+      "flrc:marks": {
+        "agc_preamble_start": 1328253.3,
+        "preamble21_start": 1328347.8,
+        "sync_start": 1328430.5,
+        "body_start": 1328556.5,
+        "payload_start": 1328682.5,
+        "crc_start": 1334732.0,
+        "end": 1335031.3
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 12232,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 520,
+      "cr": "1/2",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "ad09f2bcdbe5"
+    },
+    {
+      "event": "tx",
+      "seq": 12233,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 520,
+      "cr": "1/2",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "303132333435363738392062726f776e2030313233343536373839203031323334353637383920464c5243204c523230323120646f67206c617a7920746865206c617a79207465737420666f78207061636b6574207465737420717569636b20464c5243206c617a"
+    },
+    {
+      "event": "tx",
+      "seq": 12234,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 520,
+      "cr": "1/2",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 4,
+      "sync": "2d014b1d",
+      "payload_hex": "6edef7ae75b56b39bd01792066b0a4e160df5021591f6c0e07ea8503e5fb32ab3a53b207aef7d835de2ad4a0ee3f0c4e6558f94dc4b6c1cb8497f01bbfaaabcdb82e76aedd5bf3283441ad8d404edff52550fc20a1633d4664539edffa7709cc"
+    }
+  ]
+}

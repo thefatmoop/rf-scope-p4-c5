@@ -1,0 +1,37 @@
+LR2021 FLRC generator, command `tx br=520 cr=2 count=1 hex=4c523230323120464c524320666f7820 crc=3 ; tx br=520 cr=2 count=1 hex=3dd7a55a286a crc=3 ; tx br=520 cr=2 count=1 hex=2ae9a69732584006638d8592266f8560ba1fc789cf7c044067f639744e174bc9ea467686a3808953eda870caaf5bbf8427900a879a19e56494646acc0f05a8850cf38453b0c5bb8a016683512ece897c crc=3`
+
+File: vary_26_br520_cr12_crc3.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 520 kb/s (on air, before coding is removed)
+Coding rate: 1/2 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 2D014B1D (32 bits)
+CRC: 3 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 3 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 12226, payload (16 bytes):
+    hex:   4C 52 32 30 32 31 20 46 4C 52 43 20 66 6F 78 20
+    ascii: LR2021 FLRC fox 
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00104C523230323120464C524320666F7820E2E2F9
+
+  Packet 2, generator sequence 12227, payload (6 bytes):
+    hex:   3D D7 A5 5A 28 6A
+    ascii: =..Z(j
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00063DD7A55A286A896A68
+
+  Packet 3, generator sequence 12228, payload (80 bytes):
+    hex:   2A E9 A6 97 32 58 40 06 63 8D 85 92 26 6F 85 60 BA 1F C7 89 CF 7C 04 40 67 F6 39 74 4E 17 4B C9 EA 46 76 86 A3 80 89 53 ED A8 70 CA AF 5B BF 84 27 90 0A 87 9A 19 E5 64 94 64 6A CC 0F 05 A8 85 0C F3 84 53 B0 C5 BB 8A 01 66 83 51 2E CE 89 7C
+    ascii: *...2X@.c...&o.`.....|.@g.9tN.K..Fv....S..p..[..'......d.dj........S.....f.Q...|
+    on air before coding (sync, 16-bit header, payload, CRC): 2D014B1D00502AE9A69732584006638D8592266F8560BA1FC789CF7C044067F639744E174BC9EA467686A3808953EDA870CAAF5BBF8427900A879A19E56494646ACC0F05A8850CF38453B0C5BB8A016683512ECE897C9BF50D

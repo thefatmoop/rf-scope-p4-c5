@@ -1,0 +1,15 @@
+LR2021 FLRC generator, command `tx br=650 cr=3 count=2 interval=300`
+
+File: gain_05_br650_cr34_g14.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 1.4 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Packets: 2 were sent (tx br=650 cr=3 count=2 interval=300), but no decoder found any in this recording:
+at this receiver gain they sit under the RTL-SDR's 8-bit quantization. Their bytes are unknown.
+Kept as a hard (probably impossible) case and as a no-false-detection check.

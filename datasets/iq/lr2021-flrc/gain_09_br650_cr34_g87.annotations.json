@@ -1,0 +1,88 @@
+{
+  "global": {
+    "core:datatype": "cu8",
+    "core:sample_rate": 2048000,
+    "core:version": "1.0.0",
+    "core:hw": "Nooelec NESDR V5 via ESP32-P4 SDR I/Q history",
+    "core:description": "LR2021 FLRC generator capture for reverse engineering",
+    "flrc:p4_history": {
+      "rate": 2048000,
+      "samples": 2097152,
+      "storedMs": 1024,
+      "newestAtMs": 5246530,
+      "centerHz": 918000000,
+      "span": 1600000,
+      "loHz": 918128000
+    },
+    "flrc:tx_command": "tx br=650 cr=3 count=2 interval=300",
+    "flrc:gain_tenths_db": 87,
+    "flrc:center_hz": 918000000,
+    "flrc:tx_freq_hz": 918000000,
+    "flrc:offset_hz": -128000,
+    "flrc:bitrate": 650000,
+    "flrc:bursts": [],
+    "flrc:sent_at_unix": 1794897081.3605454
+  },
+  "captures": [
+    {
+      "core:sample_start": 0,
+      "core:frequency": 918128000
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 998885,
+      "core:sample_count": 1377,
+      "core:freq_lower_edge": 917609348,
+      "core:freq_upper_edge": 918389348,
+      "core:label": "FLRC 650k CR 3/4 len 29 OK",
+      "core:comment": "seq 4820 payload 4641424c4520464c5243203635304b20332f3420233030303034383230",
+      "flrc:air_hex": "2d014b1d001d4641424c4520464c5243203635304b20332f342023303030303438323098e3",
+      "flrc:reference_ok": true,
+      "flrc:snr_db": -0.0,
+      "flrc:marks": {
+        "agc_preamble_start": 998885.1,
+        "preamble21_start": 998960.7,
+        "sync_start": 999026.9,
+        "body_start": 999127.7,
+        "payload_start": 999194.9,
+        "crc_start": 1000169.6,
+        "end": 1000262.0
+      }
+    }
+  ],
+  "flrc:generator_events": [
+    {
+      "event": "tx",
+      "seq": 4819,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "3/4",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "4641424c4520464c5243203635304b20332f3420233030303034383139"
+    },
+    {
+      "event": "tx",
+      "seq": 4820,
+      "source": "command",
+      "mod": "flrc",
+      "frequency_hz": 918000000,
+      "power_dbm": -9,
+      "preset": -1,
+      "br_kbps": 650,
+      "cr": "3/4",
+      "preamble_bits": 24,
+      "bt": 0.5,
+      "crc_bytes": 2,
+      "sync": "2d014b1d",
+      "payload_hex": "4641424c4520464c5243203635304b20332f3420233030303034383230"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+LR2021 FLRC generator, command `tx br=260 cr=4 sync=12AB34CD hex=00112233445566778899AABB count=2 interval=300`
+
+File: cr1_sync_len.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 2048000 samples/s
+Center frequency (0 Hz in the file): 918.128000 MHz
+Length: 2097152 complex samples (1.024 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 44.5 dB.
+  This is the receiver's raw 2.048 MS/s stream, unfiltered.
+
+Transmitter: Semtech LR2021 (ESP32 FLRC generator), set to 918.000000 MHz, -9 dBm
+
+Modulation: FLRC (Semtech's GMSK-type modulation, sent as offset-QPSK; see the README)
+Bit rate: 260 kb/s (on air, before coding is removed)
+Coding rate: 1/1 as the generator reported it (1/1 = uncoded; the command's cr= is the generator's own index)
+Gaussian BT: 0.5
+AGC preamble: 24 bits of 1010...
+Sync word: 12AB34CD (32 bits)
+CRC: 2 bytes
+Whitening: none. Interleaver: none.
+
+Packets: 2 in this recording, in the order they were sent:
+
+  Packet 1, generator sequence 4610, payload (12 bytes):
+    hex:   00 11 22 33 44 55 66 77 88 99 AA BB
+    ascii: .."3DUfw....
+    on air before coding (sync, 16-bit header, payload, CRC): 12AB34CD000C00112233445566778899AABB79F6
+
+  Packet 2, generator sequence 4611, payload (12 bytes):
+    hex:   00 11 22 33 44 55 66 77 88 99 AA BB
+    ascii: .."3DUfw....
+    on air before coding (sync, 16-bit header, payload, CRC): 12AB34CD000C00112233445566778899AABB79F6

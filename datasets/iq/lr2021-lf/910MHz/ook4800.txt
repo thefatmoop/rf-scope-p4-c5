@@ -1,0 +1,29 @@
+LR2021 test transmitter on its LF path, command `tx mod=ook br=4800`
+
+File: ook4800.cu8
+Format: raw unsigned 8-bit interleaved I/Q (I, Q, I, Q ...); 127.5 is zero. No header.
+Sample rate: 256000 samples/s
+Center frequency (0 Hz in the file): 910.015592 MHz
+Length: 413696 complex samples (1.616 s)
+Receiver: Nooelec NESDR v5 (RTL-SDR, 8-bit ADC) on the ESP32-P4 SDR, gain 12.5 dB.
+  Below 1.024 MS/s this is the P4's own decimated, low-pass filtered stream, as its I/Q history stores it.
+
+Transmitter: Semtech LR2021 (ESP32-P4 generator, firmware fable-lr2021-multi-3), set to 910.000000 MHz, -9 dBm, LF path, board antenna matched for 868/915 MHz. Both were in a shielded enclosure, close together.
+
+Modulation: OOK (the LR2021's own OOK modem)
+Bit rate: 4800 bit/s
+Pulse shaping: none
+
+Frame on air, in order:
+  preamble: 64 bits of alternating 1/0 (the chip's packet engine)
+  sync word: 2D D4 A7 39
+  payload
+  CRC: 2 bytes, the chip's CRC-16 (CCITT polynomial, from 0x1D0F, inverted), over the payload
+Line code: NRZ, most significant bit first
+
+Payload sent (24 bytes):
+  hex:   46 41 42 4C 45 20 4C 52 20 4F 4F 4B 20 34 38 30 30 20 23 30 30 30 33 38
+  ascii: FABLE LR OOK 4800 #00038
+  (the payload field only; preamble, sync word, header and CRC are not included)
+
+The recording holds one frame, sent once, somewhere in it.
