@@ -1,0 +1,22 @@
+# ESP-Hosted 2.12.13, issue https://github.com/espressif/esp-hosted-mcu/issues/243
+# Keep an already acknowledged packet pending across receive-allocation failures.
+--- a/host/drivers/transport/sdio/sdio_drv.c
++++ b/host/drivers/transport/sdio/sdio_drv.c
+@@ -1190,2 +1190,3 @@
+ 	bool pending = true;
++	bool rx_alloc_pending = false;
+ 
+@@ -1297,1 +1298,3 @@
+-		if (!(BIT(SDIO_INT_NEW_PACKET) & interrupts)) {
++		/* NEW_PACKET was acknowledged before allocation. A retry must drain
++		 * those same unread bytes even when no new interrupt is asserted. */
++		if (!(BIT(SDIO_INT_NEW_PACKET) & interrupts) && !rx_alloc_pending) {
+@@ -1342,4 +1345,5 @@
+ 		if (!rxbuff) {
++			rx_alloc_pending = true;
+ 			pending = true;
+ 			SDIO_DRV_UNLOCK();
+ 			g_h.funcs->_h_msleep(SDIO_RX_ALLOC_RETRY_MS);
+@@ -1348,1 +1352,2 @@
++		rx_alloc_pending = false;
+ 		data_left = len_from_slave;

@@ -1,0 +1,14 @@
+.pio/
+.pio-core/
+.uv-cache/
+__pycache__/
+.vscode/
+managed_components/
+build/
+*.log
+ESP32-P4-RTL-SDR-app/sdkconfig.*
+ESP32-P4-RTL-SDR-app/src/web_assets.h
+esp32_c5_sdr/upstream/components/esp-dsp/
+esp32_c5_sdr/upstream/sdkconfig
+esp32_c5_sdr/upstream/sdkconfig.old
+esp32_c5_sdr/upstream/dependencies.lock

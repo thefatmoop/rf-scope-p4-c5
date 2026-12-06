@@ -1,0 +1,51 @@
+# RF Scope for ESP32-P4 and ESP32-C5
+
+Turn a Waveshare ESP32-P4-WIFI6-Touch-LCD-5 into a touchscreen spectrum and waterfall display. Plug a Nooelec NESDR V5 into the P4's high-speed USB port for RTL-SDR reception. Add a Waveshare ESP32-C5-WIFI6-KIT-N16R8 on the second USB interface for snapshot spectra around 2.4 and 5.8 GHz. Both receivers can stay plugged in. The P4 reads one at a time.
+
+Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/refs/heads/main/firmware/rf-scope-p4-c5-firmware.zip) for the boards or the [three STL models](cad/README.md) for the printed enclosure.
+
+## Connect the receivers
+
+The numbers below are **physical pins on J3**, the P4's 40-pin header. Locate pin 1 on the board before connecting power. Each USB-A column gives the numbered contacts of a **female USB-A breakout**. Use its signal labels to identify the contacts from the solder side.
+
+```text
+Waveshare P4 LCD-5                 USB-A breakout #1       Waveshare C5 kit
+J3 pin  1   5V     --------------  1  VBUS     |
+J3 pin 21   GPIO24 --------------  2  D-       |-- USB-A to USB-C data cable
+J3 pin 23   GPIO25 --------------  3  D+       |                |
+J3 pin 19   GND    --------------  4  GND      |                +-- port marked USB
+
+P4 onboard USB OTG (USB-C) ------- USB-C host to USB-A adapter ---- RTL-SDR
+```
+
+For a build with **both USB-A sockets on J3**, replace the onboard OTG adapter in the last line with this second breakout. It uses the same high-speed bus as the onboard OTG port. Leave that port empty with this layout.
+
+```text
+Waveshare P4 LCD-5                 USB-A breakout #2       Nooelec NESDR V5
+J3 pin  3   5V     --------------  1  VBUS     |
+J3 pin 25   USBD_N --------------  2  D-       |----------- USB-A plug
+J3 pin 27   USBD_P --------------  3  D+       |
+J3 pin 29   GND    --------------  4  GND      |
+```
+
+The diagrams assume the P4 supplies both receivers with 5 V. If a breakout already has an external VBUS supply, leave its J3 5 V lead open and keep the common ground. Keep each D+/D- pair together. Use a short, USB 2.0 high-speed-rated cable or controlled-impedance traces for the RTL-SDR path. The onboard OTG adapter is the configuration used in the project hardware checks.
+
+The C5 uses its native USB-C port for reception. Its separate UART port is for programming and diagnostics. Waveshare documents both connectors and the P4 header numbering. [P4 pinout](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-5#pinout-definition) · [P4 schematic](https://files.waveshare.com/wiki/ESP32-P4-WIFI6-Touch-LCD-5/ESP32-P4-WIFI6-Touch-LCD-5-Schematic.pdf) · [C5 schematic](https://files.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX/ESP32-C5-WIFI6-KIT-NXRX-Schematic.pdf)
+
+## First use
+
+1. Install the P4 application and the C5 add-on firmware using the [build and flash instructions](BUILD.md).
+2. Power the P4. Open the receiver badge on the touchscreen and select **Nooelec** (source 0) or **ESP32-C5** (source 3).
+3. For a first C5 check, select **2442 MHz**, **5 MHz** span, and **AUTO** gain. The live spectrum and waterfall should advance. The **5800 MHz** shortcut switches to the upper band.
+4. For browser control, open the network menu on the LCD, choose a network mode, then open the address shown on the display.
+
+| Receiver | What it supplies |
+| --- | --- |
+| Nooelec NESDR V5 | RTL-SDR I/Q for the spectrum, waterfall, supported audio modes and decoders. |
+| ESP32-C5 | Snapshot spectra with gaps between captures. Experimental tuning windows are 2130–2730 and 4790–5990 MHz. Fixed views support 1, 5, 10, 20 and 40 MHz spans with 100 kHz tuning steps. Wider views sweep sequentially across the band. |
+
+## Source and credits
+
+The P4 application and offline browser UI are in `ESP32-P4-RTL-SDR-app/`. The modified C5 receiver is in `esp32_c5_sdr/upstream/`. Both use the frequency-sweep planner in `shared/`.
+
+The P4 uses LakeShark's radio adapter, Osmocom RTL-SDR tuner code, Waveshare display initialization and Adafruit bitmap glyphs. The C5 adapter builds on ESPsoup and ESPARGOS ESP-SDR, with a radix-4 FFT adapted from widscan58. The source files retain their individual notices. [Project license](LICENSE) · [RTL-SDR provenance](ESP32-P4-RTL-SDR-app/lib/rtl_sdr/UPSTREAM.md) · [C5 upstream notice](esp32_c5_sdr/upstream/NOTICE)

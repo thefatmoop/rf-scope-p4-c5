@@ -1,0 +1,37 @@
+# Rated limits for ESP32-P4 revision 3.2 and Waveshare's GD25Q256E.
+# Hosted correction revision 2: retain pending RX after allocation failure.
+# scripts/sdk_build_hooks.py applies checked source patches during SDK configure.
+CONFIG_SPIRAM=y
+# Application upgrades must prove post-boot health before losing A/B rollback.
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+CONFIG_SPIRAM_SPEED_250M=y
+# CONFIG_SPIRAM_SPEED_200M is not set
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_400=y
+# CONFIG_ESP32P4_SELECTS_REV_LESS_V3 is not set
+CONFIG_ESPTOOLPY_FLASHFREQ_120M=y
+# CONFIG_ESPTOOLPY_FLASHFREQ_80M is not set
+CONFIG_ESPTOOLPY_FLASHFREQ_VAL=120
+CONFIG_ESPTOOLPY_FLASHFREQ="80m"
+CONFIG_SPI_FLASH_HPM_ENA=y
+# CONFIG_SPI_FLASH_HPM_AUTO is not set
+CONFIG_BOOTLOADER_FLASH_DC_AWARE=y
+CONFIG_SPI_FLASH_HPM_DC_AUTO=y
+# Weather HTTPS runs in the background using PSRAM, leaving internal RAM for DMA.
+# CONFIG_MBEDTLS_INTERNAL_MEM_ALLOC is not set
+CONFIG_MBEDTLS_EXTERNAL_MEM_ALLOC=y
+# Authenticate upgrades before switching protocols; register viewers after success.
+# Transport components are pinned in platformio.ini to match the installed core.
+CONFIG_HTTPD_WS_PRE_HANDSHAKE_CB_SUPPORT=y
+CONFIG_HTTPD_WS_POST_HANDSHAKE_CB_SUPPORT=y
+# A slow AP viewer must not consume the internal RAM needed by SDIO/RPC.
+# Keep network packet queues in PSRAM and bound each TCP connection's backlog.
+# remote_headers.py confines Arduino header overrides to application builds.
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+CONFIG_SPIRAM_MALLOC_RESERVE_INTERNAL=32768
+CONFIG_LWIP_TCP_SND_BUF_DEFAULT=16384
+CONFIG_LWIP_TCP_WND_DEFAULT=16384
+CONFIG_LWIP_TCP_OOSEQ_MAX_PBUFS=4
+# Local WebRTC media transport (HTTP remains signaling/offline fallback).
+CONFIG_MBEDTLS_SSL_PROTO_DTLS=y
+CONFIG_MBEDTLS_SSL_DTLS_SRTP=y
+CONFIG_MBEDTLS_X509_CREATE_C=y

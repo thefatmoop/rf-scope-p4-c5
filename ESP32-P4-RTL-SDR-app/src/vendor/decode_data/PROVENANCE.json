@@ -1,0 +1,48 @@
+{
+  "lakesharkRepository": "https://github.com/SAMS0N1TE/LakeShark",
+  "lakesharkCommit": "1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb",
+  "lakesharkLicense": "GPL-3.0, full verbatim LICENSE retained",
+  "lakesharkFiles": [
+    {
+      "upstreamPath": "components/lakeshark/apps/fm/aprs.c",
+      "upstreamUrl": "https://github.com/SAMS0N1TE/LakeShark/blob/1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb/components/lakeshark/apps/fm/aprs.c",
+      "upstreamGitBlob": "c1b8ba88d2bad5631fd9ca8c37460d1032253a43",
+      "upstreamSha256": "e53ab35eccc900fbe00ad7a99f564530c1f271dc45d282769f175e7b92ff6a87",
+      "portedFile": "aprs.c",
+      "portedSha256": "dfc301eb4702831b8db2ba4f2f56100223400cf9690e11317e190ed4ca16a1a2"
+    },
+    {
+      "upstreamPath": "components/lakeshark/apps/fm/aprs.h",
+      "upstreamUrl": "https://github.com/SAMS0N1TE/LakeShark/blob/1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb/components/lakeshark/apps/fm/aprs.h",
+      "upstreamGitBlob": "e66cf314bd4e9d37e6266316d934a53df0953ad8",
+      "upstreamSha256": "27c9f92e0ca13f9e52c9d9b8e203449e18eb6c83e08a376ec63364ddabb4a674",
+      "portedFile": "aprs.h",
+      "portedSha256": "b64add89fbf8f635faa6560ed71d2280c01c5306466e92cb4fbd116d44f4656e"
+    },
+    {
+      "upstreamPath": "components/lakeshark/apps/fm/same.c",
+      "upstreamUrl": "https://github.com/SAMS0N1TE/LakeShark/blob/1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb/components/lakeshark/apps/fm/same.c",
+      "upstreamGitBlob": "178b0339202a13bb5ad94eacbdfd68c86c7adcaf",
+      "upstreamSha256": "b02a3992345632acb97de20af92e22b6d732349b363995f3bc76d5909b84814f",
+      "portedFile": "same.c",
+      "portedSha256": "ebbe3fb098a36755452d9d7de682ebf41228867536153ac183e46aa66352bd77"
+    },
+    {
+      "upstreamPath": "components/lakeshark/apps/fm/same.h",
+      "upstreamUrl": "https://github.com/SAMS0N1TE/LakeShark/blob/1f8e2e8b7a092106a9bdd02981f966a5c4c3e8cb/components/lakeshark/apps/fm/same.h",
+      "upstreamGitBlob": "da9c7ec2b5e76e7bce86bd9f19dfd01515f9494f",
+      "upstreamSha256": "31f6bbde509a314d4da0b91edde838d5b08f691a4a64e6ce51e827d18ca08f98",
+      "portedFile": "same.h",
+      "portedSha256": "3b62701acf96510947b99180aef3a1b82db25711060243c0a9030b286d6a77fb"
+    }
+  ],
+  "dtmfSource": {
+    "repository": "https://github.com/EliasOenal/multimon-ng",
+    "commit": "1885e754688b7190d89250369c2585a7adee9bf4",
+    "url": "https://github.com/EliasOenal/multimon-ng/blob/1885e754688b7190d89250369c2585a7adee9bf4/demod_dtmf.c",
+    "sha256": "282d66f388012fd2b47e742e91a1ed63e07e44acc06735592de6e4d6b29bd40b"
+  },
+  "dtmfLicense": "GPL-2.0-or-later; upstream notice and GPL2text retained, combinedprojectGPL3",
+  "dtmfPortSha256": "ae2a42d5466d9693a5a63e455fc31549266742650c19a056429a05f25fead904",
+  "note": "No upstream source executed; modified ports compiled/tested as native application source using independent generated signals. No RF sensitivity or live data-mode reception claimed."
+}

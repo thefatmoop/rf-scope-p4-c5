@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+
+if(NOT DEFINED IDF_TARGET)
+    set(IDF_TARGET "esp32c5")
+endif()
+if(NOT IDF_TARGET STREQUAL "esp32c5")
+    message(FATAL_ERROR "Configure this receiver with -DIDF_TARGET=esp32c5")
+endif()
+set(ENV{IDF_COMPONENT_MANAGER} "0")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+idf_build_set_property(MINIMAL_BUILD ON)
+idf_build_set_property(ESP_SDR_STREAMING OFF)
+project(esp_sdr)
