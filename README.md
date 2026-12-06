@@ -21,6 +21,12 @@ The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks
 
 Download the [raw I/Q dataset and annotations](https://github.com/thefatmoop/rf-scope-p4-c5/releases/tag/iq-dataset-v1): 783 recordings, with transmitter descriptions, original capture annotations where available, and SHA-256 checksums. The [dataset guide and searchable manifest](datasets/iq/README.md) explain the file format, label provenance, and relationship to the study. The study's AUTO analyzer is a development snapshot; the firmware bundle on this page provides the protocol-specific decoders listed above.
 
+### Room for improvement
+
+The recorded training and validation corpus comes from just **two radio sources: the Semtech SX1276 and LR2021 test transmitters**. This limits how well the current results represent other radios and signals in the 915 MHz ISM band.
+
+A useful next step would be to use a programmable SDR transmitter such as a [PlutoSky R2](https://opensourcesdrlab.com/products/plutosky-r2) to generate additional modulation types, symbol rates, pulse shapes, and packet formats. Capturing these signals with known transmitted payloads, across different signal levels and frequency offsets, would broaden training and validation toward a more general-purpose **915 MHz ISM decoder**. Keep independent recordings and transmitter configurations for validation to check whether improvements carry over to unfamiliar signals. This is proposed future work.
+
 ## Parts
 
 | Part | Hardware |
