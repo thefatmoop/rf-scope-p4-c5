@@ -2,7 +2,17 @@
 
 Turn a Waveshare ESP32-P4-WIFI6-Touch-LCD-5 into a touchscreen spectrum and waterfall display. Plug a Nooelec NESDR V5 into the P4's high-speed USB port for RTL-SDR reception. Add a Waveshare ESP32-C5-WIFI6-KIT-N16R8 on the second USB interface for snapshot spectra around 2.4 and 5.8 GHz. Both receivers can stay plugged in. The P4 reads one at a time.
 
+[Watch the RF Scope video on YouTube](https://youtu.be/DcC7IONO_wA).
+
 Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/refs/heads/main/firmware/rf-scope-p4-c5-firmware.zip) for the boards or the [three STL models](cad/README.md) for the printed enclosure.
+
+## Parts
+
+| Part | Hardware |
+| --- | --- |
+| Touchscreen host | [Waveshare ESP32-P4-WIFI6-Touch-LCD-5](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-5.htm) |
+| RTL-SDR receiver | Nooelec NESDR V5 |
+| Optional USB receiver | [Waveshare ESP32-C5-WIFI6-KIT-N16R8](https://www.amazon.com/dp/B0G34WYL8M) |
 
 ## Connect the receivers
 
