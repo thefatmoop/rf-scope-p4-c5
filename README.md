@@ -11,7 +11,7 @@ Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/
 | Part | Hardware |
 | --- | --- |
 | Touchscreen host | [Waveshare ESP32-P4-WIFI6-Touch-LCD-5](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-5.htm) |
-| RTL-SDR receiver | Nooelec NESDR V5 |
+| RTL-SDR receiver | [Nooelec NESDR SMArt v5](https://www.nooelec.com/store/sdr/sdr-receivers/nesdr-smart-sdr.html) |
 | Optional USB receiver | [Waveshare ESP32-C5-WIFI6-KIT-N16R8](https://www.amazon.com/dp/B0G34WYL8M) |
 
 ## Connect the receivers
