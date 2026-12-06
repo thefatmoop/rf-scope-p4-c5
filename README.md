@@ -12,7 +12,6 @@ RF Scope turns a Waveshare ESP32-P4 touchscreen and a Nooelec RTL-SDR into a sta
 - **Listen on the P4:** local AM, FM/NFM, USB, LSB, and WFM demodulation with audio through the P4 speaker. USB and LSB are upper and lower sideband. Browser listening supports AM, NFM, USB, and LSB; WFM plays on the P4.
 - **Explore the spectrum:** touch tuning, adjustable bandwidth and FFT size, waterfall history, peak hold, gain and level controls, and wider-band surveys using frequency sweeps.
 - **Use the Wi-Fi web interface:** join your network or connect to the device's access point for remote tuning, live spectrum and waterfall views, audio controls, decoding, and firmware updates. The interface is served by the P4, with its pages and scripts stored locally.
-- **Decode signals:** built-in POCSAG, FLEX, APRS/AX.25, SAME, DTMF, ADS-B, LoRa, and raw 2-FSK/GFSK decoders, including automatic rate detection in supported modes.
 
 Download the [firmware bundle](https://github.com/thefatmoop/rf-scope-p4-c5/raw/refs/heads/main/firmware/rf-scope-p4-c5-firmware.zip) for the boards and the [three STL models](cad/README.md) for the printed enclosure.
 
@@ -26,7 +25,7 @@ The main achievement of this working proof of concept for a limited “universal
 
 The [annotation study (PDF, 237 pages, 66 MiB)](docs/ANNOTATION-STUDY.pdf) walks through how the P4 development build analyzed recordings from SX1276 and LR2021 transmitters. Annotated examples show where the decoder recovered the transmitted payload, where it missed a frame, and where it reported incorrect bytes. The opening scoreboard compares clean recordings with cases that add noise or cut off part of the signal.
 
-Download the [raw I/Q dataset and annotations](https://github.com/thefatmoop/rf-scope-p4-c5/releases/tag/iq-dataset-v1): 783 recordings, with transmitter descriptions, original capture annotations where available, and SHA-256 checksums. The [dataset guide and searchable manifest](datasets/iq/README.md) explain the file format, label provenance, and relationship to the study. The study's AUTO analyzer is a development snapshot; the firmware bundle on this page provides the protocol-specific decoders listed above.
+Download the [raw I/Q dataset and annotations](https://github.com/thefatmoop/rf-scope-p4-c5/releases/tag/iq-dataset-v1): 783 recordings, with transmitter descriptions, original capture annotations where available, and SHA-256 checksums. The [dataset guide and searchable manifest](datasets/iq/README.md) explain the file format, label provenance, and relationship to the study. The study's AUTO analyzer is a development snapshot; the firmware bundle on this page provides protocol-specific decoders.
 
 ### Room for improvement
 
